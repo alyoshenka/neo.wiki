@@ -10,3 +10,5 @@ Following the tutorial [here](https://docs.aws.amazon.com/iot/latest/developergu
 
 - Issue: can't connect using different topic name
 - Solution: change device policy (it was only allowing pub/sub with "sdk/test/python"
+
+success! I can turn an LED on and off using the MQTT test client
