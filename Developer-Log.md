@@ -16,3 +16,5 @@ success! I can turn an LED on and off using the MQTT test client
 time: 2 hrs
 
 Proposal redo: 2 hrs
+
+playing around with mqtt: 1 hr
