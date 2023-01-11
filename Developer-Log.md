@@ -14,3 +14,5 @@ Following the tutorial [here](https://docs.aws.amazon.com/iot/latest/developergu
 success! I can turn an LED on and off using the MQTT test client
 
 time: 2 hrs
+
+Proposal redo: 2 hrs
