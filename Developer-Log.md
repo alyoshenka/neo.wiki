@@ -18,3 +18,6 @@ time: 2 hrs
 Proposal redo: 2 hrs
 
 playing around with mqtt: 1 hr
+
+logged 1/14
+---
