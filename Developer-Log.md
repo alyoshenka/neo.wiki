@@ -23,4 +23,4 @@ playing around with mqtt: 1 hr
 ---
 
 Working on issue [#10](https://github.com/alyoshenka/neo/issues/10)
-- time: 1 hr
+- time: 2 hrs
