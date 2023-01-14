@@ -21,3 +21,6 @@ playing around with mqtt: 1 hr
 
 ##### logged 1/14
 ---
+
+Working on issue [#10](https://github.com/alyoshenka/neo/issues/10)
+- time: 1 hr
