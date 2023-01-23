@@ -24,8 +24,7 @@ playing around with mqtt: 1 hr
 
 Working on issue [#10](https://github.com/alyoshenka/neo/issues/10)
 - time: 2 hrs
-
-
+Other stuff
 - gathering example vids: 1 hr
 - meeting with potential teammate: 1 hr
 - discussing with teammate; reviewing stock ticker: 1 hr
