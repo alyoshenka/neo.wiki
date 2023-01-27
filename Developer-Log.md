@@ -22,13 +22,12 @@ playing around with mqtt: 1 hr
 logged 1/14
 ---
 
-Working on issue [#10](https://github.com/alyoshenka/neo/issues/10)
-- time: 2 hrs
-
-Other stuff
-- gathering example vids: 1 hr
-- meeting with potential teammate: 1 hr
-- discussing with teammate; reviewing stock ticker: 1 hr
-
-Revamping drawing library: [repo](https://github.com/alyoshenka/stockticker)
-- nested git repos? stock ticker should build on drawing library. probably too much stuff to make this a gist. I think I'm just gonna start it over.
+- Working on issue [#10](https://github.com/alyoshenka/neo/issues/10)
+  - time: 2 hrs
+- Other stuff
+  - gathering example vids: 1 hr
+  - meeting with potential teammate: 1 hr
+  - discussing with teammate; reviewing stock ticker: 1 hr
+- Revamping drawing library: [repo](https://github.com/alyoshenka/stockticker)
+  - nested git repos? stock ticker should build on drawing library. probably too much stuff to make this a gist. I think I'm just gonna start it over.
+  - add python project and set up linting + tests with Actions: 1 hr
