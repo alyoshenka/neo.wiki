@@ -33,3 +33,6 @@ logged 1/14
   - add python project and set up linting + tests with Actions: 1 hr
   - you can draw a board!: 1 hr
 ![image](https://user-images.githubusercontent.com/38815390/214993426-6dbcf673-3de4-4d6c-9fd7-89e56affae9e.png)
+
+logged 1/27
+---
