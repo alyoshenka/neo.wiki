@@ -36,3 +36,4 @@ logged 1/14
 
 logged 1/27
 ---
+- lots of `pylint` and `import` errors: 1 hr
