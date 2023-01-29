@@ -46,4 +46,4 @@ Neo
 - install and configure pylint: 1 hr
 
 Neopolitan
-- add CL arguments for message display
+- add CL arguments for message display: 1 hr
