@@ -40,6 +40,7 @@ logged 1/27
 Neopolitan
 - lots of `pylint` and `import` errors: 1 hr
 - redoing data transformation for writing symbols: 1 hr
+
 Neo
 - make code easier to understand: 1 hr
 - install and configure pylint: 1 hr
