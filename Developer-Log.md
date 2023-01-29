@@ -44,3 +44,6 @@ Neopolitan
 Neo
 - make code easier to understand: 1 hr
 - install and configure pylint: 1 hr
+
+Neopolitan
+- add CL arguments for message display
