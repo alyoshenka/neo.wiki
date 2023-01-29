@@ -4,7 +4,8 @@ This will be used to keep track of my progress throughout the completion of this
 
 ## Project Setup
 
-## Connecting IoT Devices to AWS
+start 1/2
+---
 
 Following the tutorial [here](https://docs.aws.amazon.com/iot/latest/developerguide/sdk-tutorials.html)
 
