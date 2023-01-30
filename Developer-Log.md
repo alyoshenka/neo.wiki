@@ -48,3 +48,4 @@ Neo
 Neopolitan
 - add CL arguments for message display: 1 hr
 - working on GH Actions error that is causing tests to fail: 1 hr
+  - local pylint + pytest solved by removing `__init__.py` from `src/`
