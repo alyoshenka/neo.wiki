@@ -53,3 +53,6 @@ Neopolitan
   - add `__init__.py` with `import sys; sys.path.append('src/')` to `tests/`
 - CI tests pass: 1 hr
   - couldn't merge branch because I was updating branch protection rules for the wrong repo...whoops
+
+logged 2/3
+---
