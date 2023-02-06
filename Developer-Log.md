@@ -37,6 +37,7 @@ logged 1/14
 
 logged 1/27
 ---
+
 Neopolitan
 - lots of `pylint` and `import` errors: 1 hr
 - redoing data transformation for writing symbols: 1 hr
@@ -56,3 +57,6 @@ Neopolitan
 
 logged 2/3
 ---
+
+- Neopolitan: did a bit more cleaning up: enabled scrolling speeds and padding if it scrolls itself out of data: 1 hr
+- Neo: reorganize mqtt connection code a bit and work on linter: 1 hr
