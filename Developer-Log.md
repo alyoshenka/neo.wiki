@@ -62,3 +62,4 @@ logged 2/3
 - Neo: reorganize mqtt connection code a bit and work on linter: 1 hr
   - probably doesn't work because aws_iot is not included in repo
 - research git submodules to include aws_iot in the project without manually adding all the code to my repo
+  - [how-to](https://github.blog/2016-02-01-working-with-submodules/)
