@@ -74,3 +74,4 @@ Neo:
 - added pytest locally: 1 hr
   - need to configure secrets to get workflow to pass
 - set up local secrets: 1 hr
+  - linting is good. tests fail, but are set up (almost) correctly
