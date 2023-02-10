@@ -20,7 +20,7 @@ Proposal redo: 2 hrs
 
 playing around with mqtt: 1 hr
 
-logged 1/14
+logged 1/14: 5 hrs
 ---
 
 - Working on issue [#10](https://github.com/alyoshenka/neo/issues/10)
@@ -35,7 +35,7 @@ logged 1/14
   - you can draw a board!: 1 hr
 ![image](https://user-images.githubusercontent.com/38815390/214993426-6dbcf673-3de4-4d6c-9fd7-89e56affae9e.png)
 
-logged 1/27
+logged 1/27: 7 hrs
 ---
 
 Neopolitan
@@ -55,7 +55,7 @@ Neopolitan
 - CI tests pass: 1 hr
   - couldn't merge branch because I was updating branch protection rules for the wrong repo...whoops
 
-logged 2/3
+logged 2/3: 7 hrs
 ---
 
 Neopolitan: 
@@ -76,6 +76,6 @@ Neo:
 - set up local secrets: 1 hr
   - linting is good. tests fail, but are set up (almost) correctly
 
-logged 2/10
+logged 2/10: 7 hrs
 ---
 
