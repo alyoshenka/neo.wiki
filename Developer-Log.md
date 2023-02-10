@@ -65,3 +65,6 @@ logged 2/3
   - [how-to](https://github.blog/2016-02-01-working-with-submodules/)
 - figured out linting error: was downloading pylint twice (once directly, once in requirements): 1 hr
 - get all changes merged in and resolve merge conflicts and clean up branches: 1 hr
+- get linter to work: 1 hr
+  - [solution](https://github.com/alyoshenka/neo/pull/29/files#r1102166965)
+  - also added a `.bashrc` alias to run my linting command on `lint`
