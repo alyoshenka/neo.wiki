@@ -73,3 +73,4 @@ Neo:
   - also added a `.bashrc` alias to run my linting command on `lint`
 - added pytest locally: 1 hr
   - need to configure secrets to get workflow to pass
+- set up local secrets: 1 hr
