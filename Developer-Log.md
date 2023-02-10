@@ -71,3 +71,5 @@ Neo:
 - get linter to work: 1 hr
   - [solution](https://github.com/alyoshenka/neo/pull/29/files#r1102166965)
   - also added a `.bashrc` alias to run my linting command on `lint`
+- added pytest locally: 1 hr
+  - need to configure secrets to get workflow to pass
