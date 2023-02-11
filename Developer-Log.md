@@ -75,6 +75,7 @@ Neo:
   - need to configure secrets to get workflow to pass
 - set up local secrets: 1 hr
   - linting is good. tests fail, but are set up (almost) correctly
+  - env vars need to match case. duh.
 
 logged 2/10: 7 hrs
 ---
