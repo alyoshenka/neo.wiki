@@ -83,3 +83,6 @@ logged 2/10: 7 hrs
 Neo
 - added an AWS MQTT test: 1 hr
 
+Dibiasky
+- start a (simple) react app and start looking into AWS authentication: 1 hr
+
