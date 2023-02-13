@@ -80,3 +80,6 @@ Neo:
 logged 2/10: 7 hrs
 ---
 
+Neo
+- added an AWS MQTT test: 1 hr
+
