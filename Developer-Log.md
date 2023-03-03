@@ -86,4 +86,5 @@ Neo
 Dibiasky
 - start a (simple) react app and start looking into AWS authentication: 1 hr
 - AWS Amplify tutorial: 1 hr
+- Different AWS Amplify tutorial: 1 hr
 
