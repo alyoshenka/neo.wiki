@@ -89,6 +89,7 @@ Dibiasky
 - Different AWS Amplify tutorial: 1 hr
 
 logged 3/5: 4 hrs
+---
 
 Dibiasky
 - Got stuck on that tutorial and started looking for other ones: 1 hr
