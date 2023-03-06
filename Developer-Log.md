@@ -94,7 +94,9 @@ logged 3/5: 4 hrs
 Dibiasky
 - Got stuck on that tutorial and started looking for other ones: 1 hr
 - Working on AWS Amplify tutorial - trying to attach policy: 2 hrs
-Success!
+  - Success!
+  - Solution: needed to add `wss://*` and `*/mqtt` to `aws_pubsub_endpoint`
+
 ![aws-to-pi-pubsub](https://user-images.githubusercontent.com/38815390/223209547-80ed561d-ed02-4b03-88a0-0735e7993fd6.gif)
 
 
