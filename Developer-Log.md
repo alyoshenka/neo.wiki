@@ -93,4 +93,5 @@ logged 3/5: 4 hrs
 
 Dibiasky
 - Got stuck on that tutorial and started looking for other ones: 1 hr
+- Working on AWS Amplify tutorial - trying to attach policy: 1 hr
 
