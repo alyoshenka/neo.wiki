@@ -98,6 +98,6 @@ Dibiasky
   - Solution: needed to add `wss://*` and `*/mqtt` to `aws_pubsub_endpoint`
 
 ![aws-to-pi-pubsub](https://user-images.githubusercontent.com/38815390/223209547-80ed561d-ed02-4b03-88a0-0735e7993fd6.gif)
-
-
+- Migrating example code to repo: 1 hr
+- Diagnosing `ConnectionDisrupted` errors: 1 hr
 
