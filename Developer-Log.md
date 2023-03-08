@@ -99,8 +99,9 @@ Dibiasky
 
 ![aws-to-pi-pubsub](https://user-images.githubusercontent.com/38815390/223209547-80ed561d-ed02-4b03-88a0-0735e7993fd6.gif)
 - Migrating example code to repo: 1 hr
-- Diagnosing `ConnectionDisrupted` errors: 1.5 hr
+- Diagnosing `ConnectionDisrupted` errors: 1 hr
   - Solution: `aws configure` != `sudo aws configure` (run the latter)
   - IAM > Users > Allow user to IoTAttachPolicy
   - `sudo aws iot attach-policy --policy-name 'policy' --target 'region:cognito' --output json`
+- Set up repo secrets and push to GH: 1 hr
 
