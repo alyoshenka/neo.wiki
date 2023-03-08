@@ -102,4 +102,5 @@ Dibiasky
 - Diagnosing `ConnectionDisrupted` errors: 1.5 hr
   - Solution: `aws configure` != `sudo aws configure` (run the latter)
   - IAM > Users > Allow user to IoTAttachPolicy
+  - `sudo aws iot attach-policy --policy-name 'policy' --target 'region:cognito' --output json`
 
