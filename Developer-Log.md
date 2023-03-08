@@ -104,4 +104,5 @@ Dibiasky
   - IAM > Users > Allow user to IoTAttachPolicy
   - `sudo aws iot attach-policy --policy-name 'policy' --target 'region:cognito' --output json`
 - Set up repo secrets and push to GH: 1 hr
+- Read about designing MQTT topics: 1 hr
 
