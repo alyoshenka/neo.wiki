@@ -38,6 +38,8 @@ logged 1/14: 5 hrs
 logged 1/27: 7 hrs
 ---
 
+### January
+
 Neopolitan
 - lots of `pylint` and `import` errors: 1 hr
 - redoing data transformation for writing symbols: 1 hr
@@ -79,6 +81,8 @@ Neo:
 
 logged 2/10: 7 hrs
 ---
+
+### February
 
 Neo
 - added an AWS MQTT test: 1 hr
