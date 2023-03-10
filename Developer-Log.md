@@ -105,3 +105,8 @@ Dibiasky
 - Read about designing MQTT topics: 1 hr
 - Design IoT topics and abstract MQTT connection code: 1 hr
 
+Neo
+- Design IoT topics (same as above, just in Python): 1 hr
+
+#### logged 3/10: 9 hrs
+
