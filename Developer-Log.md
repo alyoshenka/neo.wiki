@@ -4,6 +4,7 @@ This will be used to keep track of my progress throughout the completion of this
 
 ## Project Setup
 
+### January: 12 hrs
 #### start 1/2
 
 Following the tutorial [here](https://docs.aws.amazon.com/iot/latest/developerguide/sdk-tutorials.html)
@@ -34,9 +35,6 @@ playing around with mqtt: 1 hr
 ![image](https://user-images.githubusercontent.com/38815390/214993426-6dbcf673-3de4-4d6c-9fd7-89e56affae9e.png)
 
 #### logged 1/27: 7 hrs
-
-
-### January
 
 Neopolitan
 - lots of `pylint` and `import` errors: 1 hr
