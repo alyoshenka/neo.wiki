@@ -110,3 +110,5 @@ Neo
 
 #### logged 3/10: 9 hrs
 
+Neo
+- Design IoT topics on Pi; debug errors to push: 1 hr
