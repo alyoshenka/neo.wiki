@@ -114,4 +114,4 @@ Neo
 - Design IoT topics on Pi; debug errors to push: 1 hr
 
 Dibiasky
-- Figure out why I'm getting so many message alerts when just 1 is published: 1 hr
+- Working on designing IoT topics to get a response after publishing a command: 1 hr
