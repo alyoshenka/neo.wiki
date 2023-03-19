@@ -115,4 +115,5 @@ Neo
 
 Dibiasky
 - Working on designing IoT topics to get a response after publishing a command: 2 hrs
+- Setting up CI: 1 hr
 
