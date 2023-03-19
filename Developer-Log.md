@@ -114,4 +114,5 @@ Neo
 - Design IoT topics on Pi; debug errors to push: 1 hr
 
 Dibiasky
-- Working on designing IoT topics to get a response after publishing a command: 1 hr
+- Working on designing IoT topics to get a response after publishing a command: 2 hrs
+
