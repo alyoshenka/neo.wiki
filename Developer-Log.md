@@ -116,4 +116,5 @@ Neo
 Dibiasky
 - Working on designing IoT topics to get a response after publishing a command: 2 hrs
 - Setting up CI; adding some tests; setting up branch protection: 1 hr
+- Writing tests and dealing with Cognito/auth issues in Jest: 1 hr
 
