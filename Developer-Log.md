@@ -119,4 +119,5 @@ Dibiasky
 - Writing tests and dealing with Cognito/auth issues in Jest: 1 hr
 - Set up linting workflow: 1 hr
 - Fixing merge conflicts, messing around with React: 1 hr
+- Messing around with React, debugging `useState` issues: 1 hr
 
