@@ -120,4 +120,5 @@ Dibiasky
 - Set up linting workflow: 1 hr
 - Fixing merge conflicts, messing around with React: 1 hr
 - Messing around with React, debugging `useState` issues: 1 hr
+- trying to figure out why it won't connect to Amplify: 1 hr
 
