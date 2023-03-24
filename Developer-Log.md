@@ -126,4 +126,5 @@ Dibiasky
   - updated packages
   - checked that current PubSub version has no errors
     - potential issue with [v5](https://github.com/aws-amplify/amplify-js/issues/10829)
+  - **solution**: delete all `aws-amplify` files in `node_modules` and reinstall
 
