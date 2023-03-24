@@ -120,7 +120,10 @@ Dibiasky
 - Set up linting workflow: 1 hr
 - Fixing merge conflicts, messing around with React: 1 hr
 - Messing around with React, debugging `useState` issues: 1 hr
-- trying to figure out why it won't connect to Amplify: 2 hrs
+- trying to figure out why it won't connect to Amplify: 3 hrs
   - Pi can still pubsub
   - still no idea
+  - updated packages
+  - checked that current PubSub version has no errors
+    - potential issue with [v5](https://github.com/aws-amplify/amplify-js/issues/10829)
 
