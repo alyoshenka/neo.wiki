@@ -136,3 +136,8 @@ Dibiasky
   - web app running or not doesn't affect it
   - still struggling, tabling for now
 
+Neo
+- Make it so webpage can run board operations: 1 hr
+  - Allow all users to run neopixeltest with sudo without password
+  - Add alias to neopixeltest in `.bashrc`
+
