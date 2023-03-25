@@ -133,4 +133,5 @@ Dibiasky
 Dibiasky
 - working on Cognito test
   - Can still get connection status and cognito id without `withAuthenticator`
+  - web app running or not doesn't affect it
 
