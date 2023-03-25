@@ -130,3 +130,7 @@ Dibiasky
 
 #### logged 3/24: 11 hrs
 
+Dibiasky
+- working on Cognito test
+  - Can still get connection status and cognito id without `withAuthenticator`
+
