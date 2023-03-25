@@ -141,4 +141,5 @@ Neo
   - Allow all users to run neopixeltest with sudo without password
   - Add alias to neopixeltest in `.bashrc`
   - it kind of works, but not great (yet)
+  - still need to input sudo password on first go
 
