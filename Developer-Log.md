@@ -131,7 +131,8 @@ Dibiasky
 #### logged 3/24: 11 hrs
 
 Dibiasky
-- working on Cognito test
+- working on Cognito test: 1 hr
   - Can still get connection status and cognito id without `withAuthenticator`
   - web app running or not doesn't affect it
+  - still struggling, tabling for now
 
