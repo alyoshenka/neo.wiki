@@ -140,4 +140,5 @@ Neo
 - Make it so webpage can run board operations: 1 hr
   - Allow all users to run neopixeltest with sudo without password
   - Add alias to neopixeltest in `.bashrc`
+  - it kind of works, but not great (yet)
 
