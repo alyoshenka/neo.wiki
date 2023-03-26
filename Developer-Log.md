@@ -145,4 +145,5 @@ Neo
 - Working with sudo permissions to run neopixeltest: 1 hr
   - solution: allow command to flash LEDs (using sudo) to individual user, not all users 
   - I can trigger an LED animation from a webpage, that's pretty darn cool!
+- Design a data topic: 1 hr
 
