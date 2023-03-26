@@ -142,4 +142,6 @@ Neo
   - Add alias to neopixeltest in `.bashrc`
   - it kind of works, but not great (yet)
   - still need to input sudo password on first go
+- Working with sudo permissions to run neopixeltest: 1 hr
+  - solution: allow command to flash LEDs (using sudo) to individual user, not all users 
 
