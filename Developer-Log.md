@@ -147,5 +147,6 @@ Neo
   - I can trigger an LED animation from a webpage, that's pretty darn cool!
 - Design a data topic: 1 hr
 
+
 - req/res to get available Pi operations: 1 hr
 
