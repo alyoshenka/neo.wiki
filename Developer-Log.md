@@ -150,3 +150,6 @@ Neo
 
 - req/res to get available Pi operations: 1 hr
 
+Dibiasky
+- webpage design, more repo organization: 1 hr
+
