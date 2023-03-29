@@ -153,4 +153,5 @@ Neo
 Dibiasky
 - webpage design, more repo organization: 1 hr
 - make webpage wireframe match design: 1 hr
+- working with flexbox: 1 hr
 
