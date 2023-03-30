@@ -158,3 +158,6 @@ Dibiasky
 Neo
 - broke power supply somehow. Now just powering off the Pi: 1 hr
 
+Dibiasky
+- refreshing on Redux: 1 hr
+
