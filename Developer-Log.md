@@ -155,3 +155,6 @@ Dibiasky
 - make webpage wireframe match design: 1 hr
 - working with flexbox: 1 hr
 
+Neo
+- broke power supply somehow. Now just powering off the Pi: 1 hr
+
