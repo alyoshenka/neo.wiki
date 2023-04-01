@@ -166,5 +166,5 @@ Dibiasky
 
 Dibiasky
 - same as above, more Redux: 1 hr
-- displaying current subscriptions: 1 hr
+- displaying log and current subscriptions: 2 hr
 
