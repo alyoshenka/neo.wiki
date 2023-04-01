@@ -167,4 +167,6 @@ Dibiasky
 Dibiasky
 - same as above, more Redux: 1 hr
 - displaying log and current subscriptions: 2 hr
-
+- display Pi connection status: 1 hr
+  - `aws iot list-things --output json`
+    - "An error occurred (AccessDeniedException) when calling the ListThings operation: User: arn:aws:iam::644349221010:user/dibiasky is not authorized to perform: iot:ListThings on resource: * because no identity-based policy allows the iot:ListThings action"
