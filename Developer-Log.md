@@ -173,3 +173,4 @@ Dibiasky
   - Potential fixes:
     - [AWS IoT Events](https://docs.aws.amazon.com/iotevents/latest/developerguide/iotevents-start.html)
     - [Device Heartbeat](https://docs.aws.amazon.com/iotevents/latest/developerguide/iotevents-examples-dhb.html)
+  - [This](https://medium.com/devicepilot/monitoring-aws-iot-connections-9f2b43c99cf8) is the solution
