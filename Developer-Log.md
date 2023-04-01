@@ -164,3 +164,6 @@ Dibiasky
 
 #### logged 3/31: 10 hrs
 
+Dibiasky
+- same as above, more Redux: 1 hr
+
