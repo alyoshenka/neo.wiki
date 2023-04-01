@@ -86,7 +86,7 @@ Dibiasky
 - AWS Amplify tutorial: 1 hr
 - Different AWS Amplify tutorial: 1 hr
 
-### March: ? hrs
+### March: 34 hrs
 #### logged 3/5: 4 hrs
 
 Dibiasky
