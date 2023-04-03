@@ -174,3 +174,6 @@ Dibiasky
     - [AWS IoT Events](https://docs.aws.amazon.com/iotevents/latest/developerguide/iotevents-start.html)
     - [Device Heartbeat](https://docs.aws.amazon.com/iotevents/latest/developerguide/iotevents-examples-dhb.html)
   - [This](https://medium.com/devicepilot/monitoring-aws-iot-connections-9f2b43c99cf8) is the solution
+
+Neopolitan
+- look into multiprocessing and events to allow listening for messages from Neo: 1 hr
