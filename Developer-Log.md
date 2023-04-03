@@ -177,3 +177,4 @@ Dibiasky
 
 Neopolitan
 - look into multiprocessing and events to allow listening for messages from Neo: 1 hr
+- same area, research threading and events in Python: 1 hr
