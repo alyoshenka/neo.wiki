@@ -190,4 +190,5 @@ Dibiasky
 
 Neo
 - setting up laptop as a Thing: 1 hr
+- adding env var for client id, needed to get tests to pass: 1 hr
 
