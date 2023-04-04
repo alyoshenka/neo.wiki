@@ -183,6 +183,6 @@ Neopolitan
   - (not the best quality video)
 ![interrupt_with_event](https://user-images.githubusercontent.com/38815390/229645514-d48d5683-7a92-4adb-924b-6b07841b7de0.gif)
 - code organization: 1 hr
-- added pylint,
+- added pylint, updated readme: 1 hr
 
 
