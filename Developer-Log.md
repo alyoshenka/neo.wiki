@@ -186,5 +186,8 @@ Neopolitan
 - added pylint, updated readme: 1 hr
 
 Dibiasky
-- researching Amplify with multiple devs [article](https://codeolives.com/2020/02/18/aws-amplify-setup-for-multiple-team-members-with-different-aws-accounts-using-separate-environments/), and amplify auth
+- researching Amplify with multiple devs [article](https://codeolives.com/2020/02/18/aws-amplify-setup-for-multiple-team-members-with-different-aws-accounts-using-separate-environments/) and amplify auth: 1 hr
+
+Neo
+- setting up laptop as a Thing: 1 hr
 
