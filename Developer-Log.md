@@ -164,6 +164,8 @@ Dibiasky
 
 #### logged 3/31: 10 hrs
 
+### April:
+
 Dibiasky
 - same as above, more Redux: 1 hr
 - displaying log and current subscriptions: 2 hr
