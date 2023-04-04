@@ -164,8 +164,6 @@ Dibiasky
 
 #### logged 3/31: 10 hrs
 
-### April:
-
 Dibiasky
 - same as above, more Redux: 1 hr
 - displaying log and current subscriptions: 2 hr
@@ -188,5 +186,5 @@ Neopolitan
 - added pylint, updated readme: 1 hr
 
 Dibiasky
-- researching Amplify with multiple devs [article](https://codeolives.com/2020/02/18/aws-amplify-setup-for-multiple-team-members-with-different-aws-accounts-using-separate-environments/): 1 hr
+- researching Amplify with multiple devs [article](https://codeolives.com/2020/02/18/aws-amplify-setup-for-multiple-team-members-with-different-aws-accounts-using-separate-environments/), and amplify auth
 
