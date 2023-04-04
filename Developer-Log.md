@@ -191,4 +191,5 @@ Dibiasky
 Neo
 - setting up laptop as a Thing: 1 hr
 - adding env var for client id, needed to get tests to pass: 1 hr
+  - running neopixeltest twice also breaks on laptop, even after bash says 'command not found' on first run
 
