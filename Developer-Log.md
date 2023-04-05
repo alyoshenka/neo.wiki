@@ -198,5 +198,5 @@ Neo
   - as does echo neoptest
   - happens without sub.communicate as well
   - **happens when command not found**
-  
+  - shell=False same effect
 
