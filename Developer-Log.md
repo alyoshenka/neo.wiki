@@ -196,5 +196,6 @@ Neo
   - works just fine using `echo` after taking off bashrc setup stuff
   - but neoptest then echo also breaks
   - as does echo neoptest
+  - happens without sub.communicate as well
   
 
