@@ -201,3 +201,6 @@ Neo
   - shell=False same effect
   - issue was the '-i' arg
 
+Dibiasky
+- add connection state icon (instead of just text): 1 hr
+
