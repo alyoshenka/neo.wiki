@@ -194,4 +194,7 @@ Neo
   - running neopixeltest twice also breaks on laptop, even after bash says 'command not found' on first run
 - trying to figure out why cl command stops execution on second run
   - works just fine using `echo` after taking off bashrc setup stuff
+  - but neoptest then echo also breaks
+  - as does echo neoptest
+  
 
