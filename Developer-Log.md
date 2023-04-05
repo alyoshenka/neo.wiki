@@ -197,5 +197,6 @@ Neo
   - but neoptest then echo also breaks
   - as does echo neoptest
   - happens without sub.communicate as well
+  - **happens when command not found**
   
 
