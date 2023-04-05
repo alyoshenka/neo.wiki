@@ -192,7 +192,7 @@ Neo
 - setting up laptop as a Thing: 1 hr
 - adding env var for client id, needed to get tests to pass: 1 hr
   - running neopixeltest twice also breaks on laptop, even after bash says 'command not found' on first run
-- trying to figure out why cl command stops execution on second run
+- trying to figure out why cl command stops execution on second run: 1 hr
   - works just fine using `echo` after taking off bashrc setup stuff
   - but neoptest then echo also breaks
   - as does echo neoptest
