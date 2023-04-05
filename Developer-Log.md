@@ -199,4 +199,5 @@ Neo
   - happens without sub.communicate as well
   - **happens when command not found**
   - shell=False same effect
+  - issue was the '-i' arg
 
