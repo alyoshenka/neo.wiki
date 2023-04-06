@@ -25,7 +25,16 @@ This project is composed of three separate repositories that work together. This
 
 ### Making new Issues
 add to correct repo
-tags?
+
+Issues from multiple projects can be added to one project board, as is done here. The drawback is that issues can only be added to milestones from the *same* repo (same with tags I imagine). I haven't fully hashed out milestones yet but that will be a nice thing to have once I do. 
+
+When adding a new issue, make sure to add it to the correct repository. Unfortunately, if you add it to the wrong one you can't edit it to change it to a different repo, you have have to make an entirely new one. 
+
+#### Tags
+I really liked having the `week-x` and `priority-x` tags to help me figure out when an issue was planned/done and see how important issues are when I decide on a new one to work on. As mentioned above though I think that means we need to add those tags to each repository which is a lot of duplicate work. I'd say tag as you like and I'll add more tags later if I feel like we need them.
+
+#### Branches
+It would be nice to structure branches with all necessary info, such as `issue#-briefdescription-initials`, but sometimes that's a lot of work. I'd say try to organize them somehow but don't worry too much about it.
 
 ## Requirement Organization
 ### Development Log and Time Tracking
@@ -33,11 +42,11 @@ The requirement for this project is 275 hours per person. A (rough) hourly break
 
 ### Project Board Organization
 Project board columns and their intended usage (totally up for debate):
-- Backlog: Created issues that are not planned for the near future.
-- ToDo: "Up next" issues. At present there is no real timeline for these, they're more just "this needs to happen next" or "I'll work on these when I finish something else". This could be changed to a weekly plan so we have a better idea of timeline, but personally I don't feel like it needs to be.
-- In Progress: Currently working on (in some capacity). Some of these I'm more passively working on, ie I'll start working on them then leave them here while I work on something else for a bit. 
-- Review: Issues that are finished but haven't been added to the weekly report. This makes it easier for me to see exactly what issues I've worked on that week and in combination with my hour log is what I'll use for my weekly check-ins.
-- Done: It's finished, covered in my weekly check-in, and reviewed by all team members if necessary.
-- No Status: This is where all new issues/PRs get put by default. Ideally we never have things here and use it as a staging area for new issues only right after they are created. When there are 6 columns I have to scroll horizontally to see the whole board and I hate that. lol.
+- **Backlog**: Created issues that are not planned for the near future.
+- **ToDo**: "Up next" issues. At present there is no real timeline for these, they're more just "this needs to happen next" or "I'll work on these when I finish something else". This could be changed to a weekly plan so we have a better idea of timeline, but personally I don't feel like it needs to be.
+- **In Progress**: Currently working on (in some capacity). Some of these I'm more passively working on, ie I'll start working on them then leave them here while I work on something else for a bit. 
+- **Review**: Issues that are finished but haven't been added to the weekly report. This makes it easier for me to see exactly what issues I've worked on that week and in combination with my hour log is what I'll use for my weekly check-ins.
+- **Done**: It's finished, covered in my weekly check-in, and reviewed by all team members if necessary.
+- **No Status**: This is where all new issues/PRs get put by default. Ideally we never have things here and use it as a staging area for new issues only right after they are created. When there are 6 columns I have to scroll horizontally to see the whole board and I hate that. lol.
 
 ## First Steps
