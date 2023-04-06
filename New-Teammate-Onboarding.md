@@ -23,6 +23,10 @@ This project is composed of three separate repositories that work together. This
 - [Neopolitan](https://github.com/alyoshenka/neopolitan): Library for displaying text on an LED board. Also includes a graphical display for use on a laptop
 - [Dibiasky](https://github.com/alyoshenka/dibiasky): Frontend for interfacing with IoT devices
 
+### Making new Issues
+add to correct repo
+tags?
+
 ## Requirement Organization
 ### Development Log and Time Tracking
 The requirement for this project is 275 hours per person. A (rough) hourly breakdown is located in the [Developer Log](https://github.com/alyoshenka/neo/wiki/Developer-Log). This allows an easy way to view hours spent on the project, a helpful way to see where you last left off, and a way for teammates to quickly see others' work. I am tracking hour by hour because it's easiest for me, and you can see in the navigation how I summed my hours for given time periods, but feel free to do it however you want, if at all.
