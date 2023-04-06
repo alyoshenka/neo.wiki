@@ -28,6 +28,8 @@ Issues from multiple projects can be added to one project board, as is done here
 
 When adding a new issue, make sure to add it to the correct repository. Unfortunately, if you add it to the wrong one you can't edit it to change it to a different repo, you have have to make an entirely new one.
 
+Try to add at least a description, if not a full user story, to each new issue. I think most of mine have them by now, but I imagine some are still missing info. Feel free to hound me/comment on any that aren't understandable. I'm also a big fan of the checkboxes for required subtasks.
+
 I'm trying to stray away from "overall project" issues as much as possible and instead make individual "duplicate" issues for things that have to happen across all three repos, but sometimes there are overall things. Put these in the `neo` repo.
 
 
@@ -87,3 +89,4 @@ I think this is where things will start to break. This is where AWS Amplify come
 1. This is where it gets tricky...
 
 #### Your own repo??
+For cool data science stuff. idk
