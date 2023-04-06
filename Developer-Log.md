@@ -205,5 +205,5 @@ Dibiasky
 - add connection state icon (instead of just text): 1 hr
 
 Overall
-- new teammate onboarding document: 1 hr
+- new teammate onboarding document: 2 hrs
 
