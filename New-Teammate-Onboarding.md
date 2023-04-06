@@ -31,6 +31,13 @@ tags?
 ### Development Log and Time Tracking
 The requirement for this project is 275 hours per person. A (rough) hourly breakdown is located in the [Developer Log](https://github.com/alyoshenka/neo/wiki/Developer-Log). This allows an easy way to view hours spent on the project, a helpful way to see where you last left off, and a way for teammates to quickly see others' work. I am tracking hour by hour because it's easiest for me, and you can see in the navigation how I summed my hours for given time periods, but feel free to do it however you want, if at all.
 
-how to track time and manage project board
+### Project Board Organization
+Project board columns and their intended usage (totally up for debate):
+- Backlog: Created issues that are not planned for the near future.
+- ToDo: "Up next" issues. At present there is no real timeline for these, they're more just "this needs to happen next" or "I'll work on these when I finish something else". This could be changed to a weekly plan so we have a better idea of timeline, but personally I don't feel like it needs to be.
+- In Progress: Currently working on (in some capacity). Some of these I'm more passively working on, ie I'll start working on them then leave them here while I work on something else for a bit. 
+- Review: Issues that are finished but haven't been added to the weekly report. This makes it easier for me to see exactly what issues I've worked on that week and in combination with my hour log is what I'll use for my weekly check-ins.
+- Done: It's finished, covered in my weekly check-in, and reviewed by all team members if necessary.
+- No Status: This is where all new issues/PRs get put by default. Ideally we never have things here and use it as a staging area for new issues only right after they are created. When there are 6 columns I have to scroll horizontally to see the whole board and I hate that. lol.
 
 ## First Steps
