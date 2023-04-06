@@ -24,11 +24,13 @@ This project is composed of three separate repositories that work together. This
 - [Dibiasky](https://github.com/alyoshenka/dibiasky): Frontend for interfacing with IoT devices
 
 ### Making new Issues
-add to correct repo
-
 Issues from multiple projects can be added to one project board, as is done here. The drawback is that issues can only be added to milestones from the *same* repo (same with tags I imagine). I haven't fully hashed out milestones yet but that will be a nice thing to have once I do. 
 
-When adding a new issue, make sure to add it to the correct repository. Unfortunately, if you add it to the wrong one you can't edit it to change it to a different repo, you have have to make an entirely new one. 
+When adding a new issue, make sure to add it to the correct repository. Unfortunately, if you add it to the wrong one you can't edit it to change it to a different repo, you have have to make an entirely new one.
+
+I'm trying to stray away from "overall project" issues as much as possible and instead make individual "duplicate" issues for things that have to happen across all three repos, but sometimes there are overall things. Put these in the `neo` repo.
+
+
 
 #### Tags
 I really liked having the `week-x` and `priority-x` tags to help me figure out when an issue was planned/done and see how important issues are when I decide on a new one to work on. As mentioned above though I think that means we need to add those tags to each repository which is a lot of duplicate work. I'd say tag as you like and I'll add more tags later if I feel like we need them.
