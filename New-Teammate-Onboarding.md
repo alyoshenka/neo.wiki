@@ -63,3 +63,5 @@ So in short: separate and unlinked AWS accounts, for now.
 
 ### Github Collaboration
 All three repos have some very basic CI set up (more would be better, there are issues for that iirc). Because it's only the two of us working on this, the way I'd like to structure it is no required reviews for PRs, but require status checks to pass. This way we can both get work in without having to wait and if things get messed up it's just a quick Zoom call/Slack message to get it fixed. 
+
+You've been added as a collaborator to all three projects, go ahead and see if you can make a PR into all of them, if you like.
