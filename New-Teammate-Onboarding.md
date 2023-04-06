@@ -86,7 +86,14 @@ I've tested it on a new environment and it worked fine for me, but I'm curious t
 I think this is where things will start to break. This is where AWS Amplify comes in for user auth. Here's how I'd go about it:
 1. Go through the [AWS Amplify QuickStart Tutorial](https://docs.amplify.aws/start/q/integration/react/). Don't worry about using my code yet, let's just see if we can get this working. 
 1. Continue with the [PubSub](https://docs.amplify.aws/lib/pubsub/getting-started/q/platform/js/) tutorial. If you follow it exactly there are no issues, but once you start editing routes/client ids it gets weird.
-1. This is where it gets tricky...
+1. This is where it gets tricky...maybe best if we go through it together?? todo: more steps
+1. Clone Dibiasky repo and see if you can get it to work from there
+    - [can't connect using non-default topic name](https://github.com/alyoshenka/neo/wiki/Developer-Log#start-12)
+    - [weird stuff with attaching policy](https://github.com/alyoshenka/neo/wiki/Developer-Log#logged-35-4-hrs)
+
+#### Get Neo Working
+this is gonna be tough too probably
+todo: link to AWS IoT tutorial
 
 #### Your own repo??
 For cool data science stuff. idk
