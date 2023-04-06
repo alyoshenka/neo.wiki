@@ -24,3 +24,5 @@ This project is composed of three separate repositories that work together. This
 ## Requirement Organization
 
 how to track time and manage project board
+
+## First Steps
