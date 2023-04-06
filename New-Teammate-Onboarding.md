@@ -74,10 +74,16 @@ Probably the easiest one to start with because it has no AWS connection and not 
 
 1. Clone the [Neopolitan](https://github.com/alyoshenka/neopolitan) repo
 1. Follow the steps in the readme to get dependencies installed 
-  - Please take note of anything that's missed in setup steps and either let me know or just make a PR to the readme so it's documented somewhere
+    - Please take note of anything that's missed in setup steps and either let me know or just make a PR to the readme so it's documented somewhere
 1. Run the program using the steps in the readme
 1. Run the program with arguments using the steps in the readme
 
 I've tested it on a new environment and it worked fine for me, but I'm curious to know how this will break for you!
+
+#### Get Dibiasky Working
+I think this is where things will start to break. This is where AWS Amplify comes in for user auth. Here's how I'd go about it:
+1. Go through the [AWS Amplify QuickStart Tutorial](https://docs.amplify.aws/start/q/integration/react/). Don't worry about using my code yet, let's just see if we can get this working. 
+1. Continue with the [PubSub](https://docs.amplify.aws/lib/pubsub/getting-started/q/platform/js/) tutorial. If you follow it exactly there are no issues, but once you start editing routes/client ids it gets weird.
+1. This is where it gets tricky...
 
 #### Your own repo??
