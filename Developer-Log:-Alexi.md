@@ -207,3 +207,5 @@ Dibiasky
 Overall
 - new teammate onboarding document: 2 hrs
 
+#### Logged 4/7: 16 hours
+
