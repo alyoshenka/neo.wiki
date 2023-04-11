@@ -102,6 +102,8 @@ This is where we will probably start running into issues. There is some funky AW
     - `DEVICE_CERT_PEM="-----BEGIN CERTIFICATE-----xxx-----END CERTIFICATE-----"` (copy the contents of `Device.cert.pem`)
     - `DEVICE_PRIVATE_KEY="-----BEGIN RSA PRIVATE KEY-----xxx-----END RSA PRIVATE KEY-----"` (copy the contents of `Device.private.key`)
     - `ROOT_CA_CRT="-----BEGIN CERTIFICATE-----xxx-----END CERTIFICATE-----"` (copy the contents of `root-CA.crt`)
+1. todo: add missing steps that I don't know I missed yet
+1. At the end of all this, you should be able to run the program and see published messages in the [MQTT Test Client](https://us-west-2.console.aws.amazon.com/iot/home?region=us-west-2#/test)
 
 #### Your own repo??
 For cool data science stuff. idk
