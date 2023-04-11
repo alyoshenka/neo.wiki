@@ -105,6 +105,9 @@ This is where we will probably start running into issues. There is some funky AW
 1. todo: add missing steps that I don't know I missed yet
 1. At the end of all this, you should be able to run the program and see published messages in the [MQTT Test Client](https://us-west-2.console.aws.amazon.com/iot/home?region=us-west-2#/test)
 
+#### 4. Make some PRs
+Could also be the first thing. Make sure you can download all 3 repos, make some changes, submit a PR, have it pass tests, and get it merged back in. I figured just a simple edit to the ReadMe, or even just add a random new line somewhere, or if you really want to go deep look at the code and add a bunch of `// what does this do?` comments.
+
 ## Moving On: Suggested Roadmap
 This is just my thoughts of where the best place to go next would be. Totally open to discussion and it might take a moment to get even this far. 
 
