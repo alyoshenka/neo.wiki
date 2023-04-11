@@ -119,4 +119,4 @@ This is just my thoughts of where the best place to go next would be. Totally op
     - This all really depends on what you want to work on. I've barely scratched the surface of deeper AWS stuff so far, so if you wanted to get started working with Lambdas or your own DS queries you could totally start with this and we could tie them into what I have so far later. The benefit would be that we're working somewhat independently for a little bit so I have a chance to set things up better, but the drawback is it pushes back the timeline for you getting onboarded with what I have so far. 
 
 ### Bottom Line
-If we could get it so that you can run Dibiasky, Neo, and Neopolitan such that you can trigger a graphical display from the webpage by the end of the week that would be pretty cool and I think that would put us on the right track for moving forward.
+If we could get it so that you can run Dibiasky and Neo such that you can trigger an echo to your local console from the webpage by the end of the week that would be pretty cool and I think that would put us on the right track for moving forward.
