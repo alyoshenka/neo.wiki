@@ -58,12 +58,12 @@ Project board columns and their intended usage (totally up for debate):
 ## First Steps
 First off, sorry this is a bit of a mess. I'm doing my best to get it all organized, but the complexity going from one dev to multiple is quite a bit because I have to actually explain everything instead of just knowing what I want. 
 
-### AWS Collaboration
+### 1. AWS Collaboration
 Collaboration in regards to AWS is going to be tricky. I think the safest and potentially easiest way to do things right now is separate AWS accounts utilizing the same code. This makes it so that we're each responsible for any incurred costs and then we can collaborate when we run into individual access issues. I think for now this will work just fine with using separate resources, but if/when it becomes a problem it'll be a fun exercise in learning more about AWS. 
 
 So in short: separate and unlinked AWS accounts, for now.
 
-### Github Collaboration
+### 2. Github Collaboration
 All three repos have some very basic CI set up (more would be better, there are issues for that iirc). Because it's only the two of us working on this, the way I'd like to structure it is no required reviews for PRs, but require status checks to pass. This way we can both get work in without having to wait and if things get messed up it's just a quick Zoom call/Slack message to get it fixed. 
 
 You've been added as a collaborator to all three projects, go ahead and see if you can make a PR into all of them, if you like.
