@@ -98,10 +98,10 @@ This is where we will probably start running into issues. There is some funky AW
 1. Install [neo](https://github.com/alyoshenka/neo) repository
 1. Create a `.env` file in the root directory. This will hold your individual connection secrets.
 1. Using the keys from the tutorial, add these variables to `.env`:
-  - `ENDPOINT=your-aws-endpoint` (looks like `xxx.iot.us-west-2.amazonaws.com`)
-  - `DEVICE_CERT_PEM="-----BEGIN CERTIFICATE-----xxx-----END CERTIFICATE-----"` (copy the contents of `Device.cert.pem`)
-  - `DEVICE_PRIVATE_KEY="-----BEGIN RSA PRIVATE KEY-----xxx-----END RSA PRIVATE KEY-----"` (copy the contents of `Device.private.key`)
-  - `ROOT_CA_CRT="-----BEGIN CERTIFICATE-----xxx-----END CERTIFICATE-----"` (copy the contents of `root-CA.crt`)
+    - `ENDPOINT=your-aws-endpoint` (looks like `xxx.iot.us-west-2.amazonaws.com`)
+    - `DEVICE_CERT_PEM="-----BEGIN CERTIFICATE-----xxx-----END CERTIFICATE-----"` (copy the contents of `Device.cert.pem`)
+    - `DEVICE_PRIVATE_KEY="-----BEGIN RSA PRIVATE KEY-----xxx-----END RSA PRIVATE KEY-----"` (copy the contents of `Device.private.key`)
+    - `ROOT_CA_CRT="-----BEGIN CERTIFICATE-----xxx-----END CERTIFICATE-----"` (copy the contents of `root-CA.crt`)
 
 #### Your own repo??
 For cool data science stuff. idk
