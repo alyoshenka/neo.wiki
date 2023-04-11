@@ -92,8 +92,8 @@ I think this is where things will start to break. This is where AWS Amplify come
     - [weird stuff with attaching policy](https://github.com/alyoshenka/neo/wiki/Developer-Log#logged-35-4-hrs)
 
 #### Get Neo Working
-this is gonna be tough too probably
-todo: link to AWS IoT tutorial
+1. [AWS IoT Overview](https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html#aws-iot-get-started)
+1. [IoT Core Connection Tutorial](https://docs.aws.amazon.com/iot/latest/developerguide/iot-quick-start.html) (start here)
 
 #### Your own repo??
 For cool data science stuff. idk
