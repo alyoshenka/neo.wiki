@@ -108,6 +108,8 @@ This is where we will probably start running into issues. There is some funky AW
 ## Moving On: Suggested Roadmap
 This is just my thoughts of where the best place to go next would be. Totally open to discussion and it might take a moment to get even this far. 
 
+1. Team meetings/time commitments
+    - It would be great for us to have a scheduled time to meet every week to stay on the same page with what all is going on, but honestly I'm pretty darn busy and I imagine you are too. My preference is for doing our best to meet synchronously as much as we can but for the most part communicate async, but I understand that can make things more difficult and requires really good communication. Just let me know what works best for you.
 1. Add user-specific page to Dibiasky
     - I think that for now so we don't overlap code too much it might be a good idea to make separate pages in the webpage. The "correct" way to do this might be to show different information based on the currently logged-in user, the simpler way would be to just have a tab to switch between them so we could both see each others information, the easiest way would be to just add all our stuff to the homepage and not mess with stuff (too much) that isn't ours. This really depends on how interested you are in React, if you want to work on this go right ahead, if not let's go with option 3 for now and I'll look into it eventually.
 1. Your own repo??
