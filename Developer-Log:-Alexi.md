@@ -211,3 +211,6 @@ Overall
 
 #### logged 4/7: 16 hrs
 
+Overall
+- cleaned up project board and added a bunch of milestones: 1 hr
+
