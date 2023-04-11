@@ -210,4 +210,8 @@ Overall
 Overall
 - cleaned up project board and added a bunch of milestones: 1 hr
 - added ideal roadmap to new developer onboarding document: 1 hr
+- teammate onboarding discussion: 1 hr
+
+Neo
+- update readme: 1 hr
 
