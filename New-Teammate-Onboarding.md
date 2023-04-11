@@ -105,5 +105,10 @@ This is where we will probably start running into issues. There is some funky AW
 1. todo: add missing steps that I don't know I missed yet
 1. At the end of all this, you should be able to run the program and see published messages in the [MQTT Test Client](https://us-west-2.console.aws.amazon.com/iot/home?region=us-west-2#/test)
 
-#### Your own repo??
-For cool data science stuff. idk
+## Moving On: Suggested Roadmap
+This is just my thoughts of where the best place to go next would be. Totally open to discussion and it might take a moment to get even this far. 
+
+1. Add user-specific page to Dibiasky
+    - I think that for now so we don't overlap code too much it might be a good idea to make separate pages in the webpage. The "correct" way to do this might be to show different information based on the currently logged-in user, the simpler way would be to just have a tab to switch between them so we could both see each others information, the easiest way would be to just add all our stuff to the homepage and not mess with stuff (too much) that isn't ours. This really depends on how interested you are in React, if you want to work on this go right ahead, if not let's go with option 3 for now and I'll look into it eventually.
+1. Your own repo??
+    - This all really depends on what you want to work on. I've barely scratched the surface of deeper AWS stuff so far, so if you wanted to get started working with Lambdas or your own DS queries you could totally start with this and we could tie them into what I have so far later. The benefit would be that we're working somewhat independently for a little bit so I have a chance to set things up better, but the drawback is it pushes back the timeline for you getting onboarded with what I have so far. 
