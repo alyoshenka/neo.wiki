@@ -1,11 +1,7 @@
 This will be used to keep track of my progress throughout the completion of this project
 
-## Initial Project Preparation and Decisions
-
-## Project Setup
-
-### January: 12 hrs
-#### start 1/2
+## January: 12 hrs
+### start 1/2
 
 Following the tutorial [here](https://docs.aws.amazon.com/iot/latest/developerguide/sdk-tutorials.html)
 
@@ -20,7 +16,7 @@ Proposal redo: 2 hrs
 
 playing around with mqtt: 1 hr
 
-#### logged 1/14: 5 hrs
+### logged 1/14: 5 hrs
 
 - Working on issue [#10](https://github.com/alyoshenka/neo/issues/10)
   - time: 2 hrs
@@ -34,9 +30,9 @@ playing around with mqtt: 1 hr
   - you can draw a board!: 1 hr
 ![image](https://user-images.githubusercontent.com/38815390/214993426-6dbcf673-3de4-4d6c-9fd7-89e56affae9e.png)
 
-#### logged 1/27: 7 hrs
+### logged 1/27: 7 hrs
 
-### February: 14 hrs
+## February: 14 hrs
 
 Neopolitan
 - lots of `pylint` and `import` errors: 1 hr
@@ -55,7 +51,7 @@ Neopolitan
 - CI tests pass: 1 hr
   - couldn't merge branch because I was updating branch protection rules for the wrong repo...whoops
 
-#### logged 2/3: 7 hrs
+### logged 2/3: 7 hrs
 
 Neopolitan: 
 - did a bit more cleaning up: enabled scrolling speeds and padding if it scrolls itself out of data: 1 hr
@@ -76,7 +72,7 @@ Neo:
   - linting is good. tests fail, but are set up (almost) correctly
   - env vars need to match case. duh.
 
-#### logged 2/10: 7 hrs
+### logged 2/10: 7 hrs
 
 Neo
 - added an AWS MQTT test: 1 hr
@@ -86,8 +82,8 @@ Dibiasky
 - AWS Amplify tutorial: 1 hr
 - Different AWS Amplify tutorial: 1 hr
 
-### March: 34 hrs
-#### logged 3/5: 4 hrs
+## March: 34 hrs
+### logged 3/5: 4 hrs
 
 Dibiasky
 - Got stuck on that tutorial and started looking for other ones: 1 hr
@@ -108,7 +104,7 @@ Dibiasky
 Neo
 - Design IoT topics (same as above, just in Python): 1 hr
 
-#### logged 3/10: 9 hrs
+### logged 3/10: 9 hrs
 
 Neo
 - Design IoT topics on Pi; debug errors to push: 1 hr
@@ -128,7 +124,7 @@ Dibiasky
     - potential issue with [v5](https://github.com/aws-amplify/amplify-js/issues/10829)
   - **solution**: delete all `aws-amplify` files in `node_modules` and reinstall
 
-#### logged 3/24: 11 hrs
+### logged 3/24: 11 hrs
 
 Dibiasky
 - working on Cognito test: 1 hr
@@ -162,9 +158,9 @@ Dibiasky
 - refreshing on Redux: 1 hr
   - left off [here](https://redux.js.org/tutorials/essentials/part-3-data-flow)
 
-#### logged 3/31: 10 hrs
+### logged 3/31: 10 hrs
 
-### Apr: ?
+## Apr: ?
 
 Dibiasky
 - same as above, more Redux: 1 hr
@@ -209,7 +205,7 @@ Dibiasky
 Overall
 - new teammate onboarding document: 2 hrs
 
-#### logged 4/7: 16 hrs
+### logged 4/7: 16 hrs
 
 Overall
 - cleaned up project board and added a bunch of milestones: 1 hr
