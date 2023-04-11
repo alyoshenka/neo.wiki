@@ -71,7 +71,7 @@ You've been added as a collaborator to all three projects, go ahead and see if y
 ### Actual First Steps
 Let's see if we can get you set up on par with what I have so far. I expect to miss a setup step somewhere that will make you environment different from mine, so this might take a little bit of patience. 
 
-#### Get Neopolitan Working
+#### 1. Get Neopolitan Working
 Probably the easiest one to start with because it has no AWS connection and not many dependencies. I think you said you were interested in the drawing library, if not you can skip this.
 
 1. Clone the [Neopolitan](https://github.com/alyoshenka/neopolitan) repo
@@ -82,7 +82,7 @@ Probably the easiest one to start with because it has no AWS connection and not 
 
 I've tested it on a new environment and it worked fine for me, but I'm curious to know how this will break for you!
 
-#### Get Dibiasky Working
+#### 2. Get Dibiasky Working
 I think this is where things will start to break. This is where AWS Amplify comes in for user auth. Here's how I'd go about it:
 1. Go through the [AWS Amplify QuickStart Tutorial](https://docs.amplify.aws/start/q/integration/react/). Don't worry about using my code yet, let's just see if we can get this working. 
 1. Continue with the [PubSub](https://docs.amplify.aws/lib/pubsub/getting-started/q/platform/js/) tutorial. If you follow it exactly there are no issues, but once you start editing routes/client ids it gets weird.
@@ -91,7 +91,7 @@ I think this is where things will start to break. This is where AWS Amplify come
     - [can't connect using non-default topic name](https://github.com/alyoshenka/neo/wiki/Developer-Log#start-12)
     - [weird stuff with attaching policy](https://github.com/alyoshenka/neo/wiki/Developer-Log#logged-35-4-hrs)
 
-#### Get Neo Working
+#### 3. Get Neo Working
 This is where we will probably start running into issues. There is some funky AWS thing that I *know* I missed here, I'll do my best to find it beforehand but no promises. IIRC, the solution is in my dev log somewhere.
 1. [AWS IoT Overview](https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html#aws-iot-get-started)
 1. [IoT Core Connection Tutorial](https://docs.aws.amazon.com/iot/latest/developerguide/iot-quick-start.html) (start here)
