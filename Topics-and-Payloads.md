@@ -27,11 +27,17 @@ Both Neo and Dibiasky essentially need to agree on how payloads are structured.
 This section will likely be revised, but this is how it works at present: 
 
 To run an operation, Dibiasky needs to send a message containing 1) that the intent is to run an operation 2) the operation to run and 3) the topic to publish its success/failure to. This looks like this: 
-```export const hubbleRunNeopixeltest = { // define the payload object
-  topic: topics.hubbleCommandRes, // topic to publish success/failure
-  action: { // define the command data object
-    cmd: 'run', // run a script in the terminal
-    data: 'neopixeltest' // script to run
+```
+# define the payload object
+export const hubbleRunNeopixeltest = {
+  # topic to publish success/failure
+  topic: topics.hubbleCommandRes,
+  # define the command data object
+  action: {
+    # run a script in the terminal
+    cmd: 'run',
+    # script to run
+    data: 'neopixeltest'
   }
 };
 ```
