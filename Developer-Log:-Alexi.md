@@ -216,3 +216,6 @@ Neo
 - update readme: 1 hr
 - document [topic structure](https://github.com/alyoshenka/neo/wiki/Topics-and-Payloads): 1 hr
 
+Dibiasky
+- added device connection status icon: 1 hr
+
