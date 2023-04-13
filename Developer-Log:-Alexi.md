@@ -219,3 +219,6 @@ Neo
 Dibiasky
 - added device connection status icon: 1 hr
 
+Overall
+- team meeting: 1 hr
+
