@@ -27,7 +27,12 @@ Both Neo and Dibiasky essentially need to agree on how payloads are structured.
 ## Circular Message Passing
 ### Get Available Operations
 How does Dibiasky know what operations Neo/IoT Devices can perform? We need this information to populate our payloads for later operation requests as well as display what all can be done.
-todo: write me
+1. Neo has a data object that stores its available operations (the things it can do)
+1. Neo subscribes to the available operations request topic
+1. Dibiasky subscribes to the operations response topic
+1. Dibiasky publishes to the operations request topic (with no payload at present)
+1. Neo subscribes to the operations response topic
+1. Dibiasky adds the operations from this payload to the webpage
 
 ### Trigger an Operation
 So, how do we request that an operation be performed? For example, how do request from Dibiasky that Neo run an operation on the LED board and get a response of whether that operation succeeded?
