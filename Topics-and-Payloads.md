@@ -4,14 +4,16 @@ AWS IoT communicates via [MQTT](https://aws.amazon.com/what-is/mqtt/) using [top
 ## Topic Tree
 ### Project-Defined Topics
 - `dt/`: used for telemetry (data)
-    - `neo/`
-        - `operations/`: Available operations todo: should prepend with `hubble/`
-            - `req/`: Request that data be queried/retrieved
-            - `res/`: Location to send this data; included in the request payload
+    - `neo/`: Commands relating to this project. Kind of redundant here, but encapsulates so that other (future) projects won't interfere
+        - `operations/`: Available operations; actions that an IoT device can perform
+            - `hubble/`: Specific to Alexi's Pi
+                - `req/`: Request that data be queried/retrieved
+                - `res/`: Location to send this data; included in the request payload
 - `cmd/`: used to send commands
     - `neo/`: Commands relating to this project. Kind of redundant here, but encapsulates so that other (future) projects won't interfere
-        - `req/`: Request that a command be performed
-        - `res/`: Send a result of the performed command (success/failure); included in the request payload
+        - `hubble/`: Specific to Alexi's Pi
+            - `req/`: Request that a command be performed
+            - `res/`: Send a result of the performed command (success/failure); included in the request payload
 ### AWS-Defined Topics
 - `'$aws/events/presence/connected/{deviceId}'`
 - `'$aws/events/presence/disconnected/{deviceId}'`
