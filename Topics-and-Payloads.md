@@ -15,8 +15,8 @@ AWS IoT communicates via [MQTT](https://aws.amazon.com/what-is/mqtt/) using [top
             - `req/`: Request that a command be performed
             - `res/`: Send a result of the performed command (success/failure); included in the request payload
 ### AWS-Defined Topics
-- `'$aws/events/presence/connected/{deviceId}'`
-- `'$aws/events/presence/disconnected/{deviceId}'`
+- `$aws/events/presence/connected/{deviceId}`: Fires when the device connects
+- `$aws/events/presence/disconnected/{deviceId}`: Fires when the device disconnects
 
 ## Circular Message Passing
 todo: talk about how the operation-sending flow works
