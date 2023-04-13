@@ -18,8 +18,23 @@ AWS IoT communicates via [MQTT](https://aws.amazon.com/what-is/mqtt/) using [top
 - `$aws/events/presence/connected/{deviceId}`: Fires when the device connects
 - `$aws/events/presence/disconnected/{deviceId}`: Fires when the device disconnects
 
+## Payloads
+Both Neo and Dibiasky essentially need to agree on how payloads are structured.
+
+### Examples
+
+
 ## Circular Message Passing
-todo: talk about how the operation-sending flow works
+How to get available operations??
+
+
+So, how do we request that an operation be performed? For example, how do request from Dibiasky that Neo run an operation on the LED board and get a response of whether that operation succeeded?
+1. Dibiasky subscribes to the operations response topic. This allows Dib to see the eventual result of the requested operation.
+1. Neo/Hubble(Pi) subscribes to the operations request topic. This allows Neo to listen for operation requests.
+1. Dibiasky publishes to the operations request channel, requesting that a specified operation be performed. For example, run an LED board animation or anything else defined in the payload.
+1. Neo receives this message and processes it, then publishes a response to the operations response topic, which allows Dib to know whether the operation was a success.
+
+todo: should more of this be defined in the payload instead???
 
 ## Events
 AWS IoT also publishes to some of its own events that can be used for IoT device status, job status, etc. More information [here](https://docs.aws.amazon.com/iot/latest/developerguide/iot-events.html).
