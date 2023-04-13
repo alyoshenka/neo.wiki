@@ -28,15 +28,15 @@ This section will likely be revised, but this is how it works at present:
 
 To run an operation, Dibiasky needs to send a message containing 1) that the intent is to run an operation 2) the operation to run and 3) the topic to publish its success/failure to. This looks like this: 
 ```js
-# define the payload object
+// define the payload object
 export const hubbleRunNeopixeltest = {
-  # topic to publish success/failure
+  // topic to publish success/failure
   topic: topics.hubbleCommandRes,
-  # define the command data object
+  // define the command data object
   action: {
-    # run a script in the terminal
+    // run a script in the terminal
     cmd: 'run',
-    # script to run
+    // script to run
     data: 'neopixeltest'
   }
 };
