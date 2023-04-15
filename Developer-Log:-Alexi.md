@@ -222,4 +222,7 @@ Dibiasky
 Overall
 - team meeting: 1 hr
 - reading into Jest testing, helping teammate: 1 hr
+- team meeting: 1 hr
+
+### logged 4/14: 9 hrs
 
