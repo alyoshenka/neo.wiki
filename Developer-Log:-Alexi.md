@@ -232,5 +232,5 @@ Neopolitan
 - document event-passing solution: 1 hr
     - having issues SSHing into Pi
     - update and restart didn't solve
-    - updating and restarting computer
+    - updating and restarting computer did the trick (funny how that works)
 
