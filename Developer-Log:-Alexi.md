@@ -226,3 +226,6 @@ Overall
 
 ### logged 4/14: 9 hrs
 
+Neopolitan
+- document event-passing solution: 1 hr
+
