@@ -230,8 +230,8 @@ Overall
 
 Neopolitan
 - document event-passing solution: 1 hr
-
-- having issues SSHing into Pi
+    - having issues SSHing into Pi
     - update and restart didn't solve
     - updating and restarting computer did the trick (funny how that works)
+- make the code work on the LED board: 1 hr
 
