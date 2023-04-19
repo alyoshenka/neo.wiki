@@ -237,4 +237,7 @@ Neopolitan
 - make the code work on the LED board: 1 hr
 - swap between hardware and graphical board: 3 hr
     - still having ssh issues in code. removed `.vscode-server/` from Pi
+https://user-images.githubusercontent.com/38815390/233147289-9125a1d9-fb15-48fe-8f5b-a17ad2885765.mp4
+
+
 
