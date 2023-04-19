@@ -240,5 +240,8 @@ Neopolitan
 
 https://user-images.githubusercontent.com/38815390/233147289-9125a1d9-fb15-48fe-8f5b-a17ad2885765.mp4
 
+Overall
+- team meeting, figuring out where to suggest we go next: 1 hr
+
 
 
