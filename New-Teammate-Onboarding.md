@@ -109,20 +109,20 @@ This is where we will probably start running into issues. There is some funky AW
 Could also be the first thing. Make sure you can download all 3 repos, make some changes, submit a PR, have it pass tests, and get it merged back in. I figured just a simple edit to the ReadMe, or even just add a random new line somewhere, or if you really want to go deep look at the code and add a bunch of `// what does this do?` comments.
 
 ## Moving On: Suggested Roadmap
-This is just my thoughts of where the best place to go next would be. Totally open to discussion and it might take a moment to get even this far. 
+This is just my thoughts of where the best place to go next would be. Totally open to discussion and it might take a moment to get even this far. Not necessarily in order of precedence.
 
-1. Team meetings/time commitments
+1. ~Team meetings/time commitments~ *already covered*
     - It would be great for us to have a scheduled time to meet every week to stay on the same page with what all is going on, but honestly I'm pretty darn busy and I imagine you are too. My preference is for doing our best to meet synchronously as much as we can but for the most part communicate async, but I understand that can make things more difficult and requires really good communication. Just let me know what works best for you.
 1. Add user-specific page to Dibiasky
     - I think that for now so we don't overlap code too much it might be a good idea to make separate pages in the webpage. The "correct" way to do this might be to show different information based on the currently logged-in user, the simpler way would be to just have a tab to switch between them so we could both see each others information, the easiest way would be to just add all our stuff to the homepage and not mess with stuff (too much) that isn't ours. This really depends on how interested you are in React, if you want to work on this go right ahead, if not let's go with option 3 for now and I'll look into it eventually.
 1. Your own repo??
     - This all really depends on what you want to work on. I've barely scratched the surface of deeper AWS stuff so far, so if you wanted to get started working with Lambdas or your own DS queries you could totally start with this and we could tie them into what I have so far later. The benefit would be that we're working somewhat independently for a little bit so I have a chance to set things up better, but the drawback is it pushes back the timeline for you getting onboarded with what I have so far. 
-
-### Updated Next-Step Thoughts
-Choose-Your-Own Adventure
-- "Does this code make sense?"
+1. "Does this code make sense?"
     - Read through the code in all 3 repos and make sure everything makes sense. Are there places where things could be done differently or need more comments? Are there some things that are just done in not the best way? I imagine this will happen anyway by nature of working on the project (and honestly I don't expect you to want to start here).
-
+1. Start picking issues
+    - This is probably a better way to go about the above item. Take a look at the project board for some issue(s) that look interesting (or ask me for some good starters) and take a crack at them. This would give you (and me) a better feel for what you're interested in working on.
+1. Do our goals/milestones make sense?
+    - Similar to #4, but perhaps a bit easier. Take a look at my project proposal and all the milestones in the 3 repositories. Do you have a clear understanding of what my goals are for this project? Can I clarify anything (I can probably clarify a lot of things, I just don't know what)? What can we add to make this align with what you want to get out of it?
 
 ### Bottom Line
 If we could get it so that you can run Dibiasky and Neo such that you can trigger an echo to your local console from the webpage by the end of the week that would be pretty cool and I think that would put us on the right track for moving forward.
