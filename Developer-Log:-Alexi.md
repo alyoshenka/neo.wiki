@@ -235,6 +235,6 @@ Neopolitan
     - updating and restarting computer didn't work
     - downgraded ssh extension to 0.96 fixed it
 - make the code work on the LED board: 1 hr
-- swap between hardware and graphical board: 2 hr
+- swap between hardware and graphical board: 3 hr
     - still having ssh issues in code. removed `.vscode-server/` from Pi
 
