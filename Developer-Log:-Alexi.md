@@ -230,7 +230,7 @@ Overall
 
 Neopolitan
 - document event-passing solution: 1 hr
-    - having issues SSHing into Pi
+- having issues SSHing into Pi: 1 hr
     - update and restart didn't solve
     - updating and restarting computer didn't work
     - downgraded ssh extension to 0.96 fixed it
