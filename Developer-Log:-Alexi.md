@@ -243,5 +243,8 @@ https://user-images.githubusercontent.com/38815390/233147289-9125a1d9-fb15-48fe-
 Overall
 - team meeting, figuring out where to suggest we go next: 1 hr
 
+Neopolitan:
+- working with events code and writing tests: 1 hr
+
 
 
