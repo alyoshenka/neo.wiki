@@ -235,7 +235,7 @@ Neopolitan
     - updating and restarting computer didn't work
     - downgraded ssh extension to 0.96 fixed it
 - make the code work on the LED board: 1 hr
-- swap between hardware and graphical board: 3 hr
+- swap between hardware and graphical board: 3 hrs
     - still having ssh issues in code. removed `.vscode-server/` from Pi
 
 https://user-images.githubusercontent.com/38815390/233147289-9125a1d9-fb15-48fe-8f5b-a17ad2885765.mp4
@@ -252,7 +252,7 @@ Neo:
     - needed to add `CLIENT_ID` secret to workflow file
 
 Neopolitan
-- work on making abstract classes to swap between graphical and hardware displays: 1 hr
+- work on making abstract classes to swap between graphical and hardware displays: 2 hrs
 
 
 
