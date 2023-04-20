@@ -244,9 +244,11 @@ Overall
 - team meeting, figuring out where to suggest we go next: 1 hr
 
 Neopolitan:
-- working with events code and writing tests: 1 hr
-- make event handling happen in `main`
+- working with events code and writing tests, make event handling happen in `main`: 1 hr
     - `git remote update origin --prune` to get rid of deleted remote branches locally
+
+Neo:
+- change env vars to not be prepended with "Hubble": 1 hr
 
 
 
