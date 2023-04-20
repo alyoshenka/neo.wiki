@@ -251,5 +251,8 @@ Neo:
 - change env vars to not be prepended with "Hubble": 1 hr
     - needed to add `CLIENT_ID` secret to workflow file
 
+Neopolitan
+- work on making abstract classes to swap between graphical and hardware displays: 1 hr
+
 
 
