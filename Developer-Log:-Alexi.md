@@ -249,6 +249,7 @@ Neopolitan:
 
 Neo:
 - change env vars to not be prepended with "Hubble": 1 hr
+    - needed to add `CLIENT_ID` secret to workflow file
 
 
 
