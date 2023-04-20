@@ -122,6 +122,7 @@ This is just my thoughts of where the best place to go next would be. Totally op
 1. Start picking issues
     - This is probably a better way to go about the above item. Take a look at the project board for some issue(s) that look interesting (or ask me for some good starters) and take a crack at them. This would give you (and me) a better feel for what you're interested in working on.
 1. Do our goals/milestones make sense?
+    - [Good First Issues](https://github.com/users/alyoshenka/projects/2/views/13)
     - Similar to #4, but perhaps a bit easier. Take a look at my project proposal and all the milestones in the 3 repositories. Do you have a clear understanding of what my goals are for this project? Can I clarify anything (I can probably clarify a lot of things, I just don't know what)? What can we add to make this align with what you want to get out of it?
 
 ### Bottom Line
