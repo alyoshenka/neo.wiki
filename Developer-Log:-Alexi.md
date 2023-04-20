@@ -245,6 +245,8 @@ Overall
 
 Neopolitan:
 - working with events code and writing tests: 1 hr
+- make event handling happen in `main`
+    - `git remote update origin --prune` to get rid of deleted remote branches locally
 
 
 
