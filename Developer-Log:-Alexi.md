@@ -263,5 +263,6 @@ Neopolitan:
 - making available operations buttons that can actually trigger the operations: 2 hr
     - \+ some project board organization
 ### logged 4/21: 15 hrs
+### 100 Hours
 Overall:
 - team meeting, discuss where we should go next, canvas updates: a hr
