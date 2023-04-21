@@ -260,6 +260,5 @@ Overall:
 Neopolitan:
 - redesigning available operations workflow: 2 hr
     - `git config --global push.default current` to autosetup remote
-
-
+- making available operations buttons that can actually trigger the operations: 1 hr
 
