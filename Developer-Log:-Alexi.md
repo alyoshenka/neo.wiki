@@ -262,4 +262,4 @@ Neopolitan:
     - `git config --global push.default current` to autosetup remote
 - making available operations buttons that can actually trigger the operations: 2 hr
     - \+ some project board organization and a team meeting
-
+### logged 4/21: 15 hrs
