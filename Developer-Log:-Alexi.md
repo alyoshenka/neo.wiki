@@ -258,7 +258,7 @@ Overall:
 - helping teammate, reading about git: 1 hr
 
 Neopolitan:
-- redesigning available operations workflow: 1 hr
+- redesigning available operations workflow: 2 hr
 
 
 
