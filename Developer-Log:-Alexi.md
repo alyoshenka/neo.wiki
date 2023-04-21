@@ -261,5 +261,7 @@ Neopolitan:
 - redesigning available operations workflow: 2 hr
     - `git config --global push.default current` to autosetup remote
 - making available operations buttons that can actually trigger the operations: 2 hr
-    - \+ some project board organization and a team meeting
+    - \+ some project board organization
 ### logged 4/21: 15 hrs
+Overall:
+- team meeting, discuss where we should go next, canvas updates: a hr
