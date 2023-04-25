@@ -272,3 +272,7 @@ Dibiasky
     - lots of errors
     - was updating array state in `useState` wrong. [solution](https://dev.to/shareef/how-to-work-with-arrays-in-reactjs-usestate-4cmi)
     - now issue of multiple additions to connected devices state
+
+Neo
+- adding neopolitan as a submodule: 1 hr
+    - breaking a lot of stuff
