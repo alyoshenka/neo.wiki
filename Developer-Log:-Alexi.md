@@ -274,7 +274,7 @@ Dibiasky
     - now issue of multiple additions to connected devices state
 
 Neo
-- adding neopolitan as a submodule: 2 hrs
+- adding neopolitan as a submodule: 3 hrs
     - breaking a lot of stuff
     - `import` = module
     - [Structuring Your Project](https://docs.python-guide.org/writing/structure/) - good article
