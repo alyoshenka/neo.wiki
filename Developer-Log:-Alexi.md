@@ -276,3 +276,5 @@ Dibiasky
 Neo
 - adding neopolitan as a submodule: 2 hrs
     - breaking a lot of stuff
+    - `import` = module
+    - [Structuring Your Project](https://docs.python-guide.org/writing/structure/) - good article
