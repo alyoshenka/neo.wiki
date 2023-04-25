@@ -274,5 +274,5 @@ Dibiasky
     - now issue of multiple additions to connected devices state
 
 Neo
-- adding neopolitan as a submodule: 1 hr
+- adding neopolitan as a submodule: 2 hrs
     - breaking a lot of stuff
