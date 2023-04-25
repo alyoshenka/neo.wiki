@@ -270,3 +270,4 @@ Overall:
 Dibiasky
 - working on getting a dynamic status of connected devices: 1 hr
     - lots of errors
+    - was updating array state in `useState` wrong. [solution](https://dev.to/shareef/how-to-work-with-arrays-in-reactjs-usestate-4cmi)
