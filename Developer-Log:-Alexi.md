@@ -267,17 +267,20 @@ Neopolitan:
 Overall:
 - team meeting, discuss where we should go next, canvas updates: 1 hr
 
-Dibiasky
+Dibiasky:
 - working on getting a dynamic status of connected devices: 2 hr
     - lots of errors
     - was updating array state in `useState` wrong. [solution](https://dev.to/shareef/how-to-work-with-arrays-in-reactjs-usestate-4cmi)
     - now issue of multiple additions to connected devices state
 
-Neo
+Neo:
 - adding neopolitan as a submodule: 3 hrs
     - breaking a lot of stuff
     - `import` = module
     - [Structuring Your Project](https://docs.python-guide.org/writing/structure/) - good article
  
-Neopolitan
-    - learning about Python modules and packages: 1 hr
+Neopolitan:
+- learning about Python modules and packages: 1 hr
+
+Dibiasky:
+- dynamic status of connected devices, lots of state update issues: 1 hr
