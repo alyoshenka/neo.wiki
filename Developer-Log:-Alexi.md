@@ -278,3 +278,6 @@ Neo
     - breaking a lot of stuff
     - `import` = module
     - [Structuring Your Project](https://docs.python-guide.org/writing/structure/) - good article
+ 
+Neopolitan
+    - learning about Python modules and packages: 1 hr
