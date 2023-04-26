@@ -290,3 +290,4 @@ Dibiasky:
 
 Neopolitan:
 - still trying to figure out import error: 1 hr
+    - this [relative imports in Python](https://gideonbrimleaf.github.io/2021/01/26/relative-imports-python.html) article might explain it
