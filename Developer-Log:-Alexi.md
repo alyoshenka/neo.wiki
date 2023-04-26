@@ -293,4 +293,6 @@ Neopolitan:
     - this [relative imports in Python](https://gideonbrimleaf.github.io/2021/01/26/relative-imports-python.html) article might explain it
     - seems like you should always import from the top
     - seems like another good [explanation](https://stackoverflow.com/questions/61759856/how-to-structure-imports-in-a-large-python-project)
+        - [example repo](https://github.com/pallets/flask)
+        - [good example repo](https://github.com/keras-team/keras/tree/master/keras)
 
