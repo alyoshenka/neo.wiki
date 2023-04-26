@@ -283,4 +283,5 @@ Neopolitan:
 - learning about Python modules and packages: 1 hr
 
 Dibiasky:
-- dynamic status of connected devices, lots of state update issues: 1 hr
+- dynamic status of connected devices, lots of state update issues: 2 hrs
+    - [current state within a callback](https://stackoverflow.com/questions/57847594/react-hooks-accessing-up-to-date-state-from-within-a-callback)
