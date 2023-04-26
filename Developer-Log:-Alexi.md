@@ -289,7 +289,7 @@ Dibiasky:
     - still having errors with saving a file not reloading page fully, probably due to my own misunderstanding
 
 Neopolitan:
-- still trying to figure out import error: 1 hr
+- still trying to figure out import error: 2 hrs
     - this [relative imports in Python](https://gideonbrimleaf.github.io/2021/01/26/relative-imports-python.html) article might explain it
     - seems like you should always import from the top
 
