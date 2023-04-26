@@ -287,3 +287,6 @@ Dibiasky:
     - [current state within a callback](https://stackoverflow.com/questions/57847594/react-hooks-accessing-up-to-date-state-from-within-a-callback)
         - `useRef()` seems to have fixed it
     - still having errors with saving a file not reloading page fully, probably due to my own misunderstanding
+
+Neopolitan:
+- still trying to figure out import error: 1 hr
