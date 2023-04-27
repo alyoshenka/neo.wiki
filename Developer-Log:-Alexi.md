@@ -299,4 +299,5 @@ Neopolitan:
 Dibiasky
 - working on making an available operations dropdown: 1 hr
     - using [this](https://mui.com/material-ui/react-select/) component
+- populate the dropdown with available operations: 1 hr
 
