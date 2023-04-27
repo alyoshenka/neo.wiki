@@ -301,3 +301,7 @@ Dibiasky
     - using [this](https://mui.com/material-ui/react-select/) component
 - populate the dropdown with available operations: 1 hr
 
+Neopolitan
+- [Python packaging tutorial](https://packaging.python.org/en/latest/tutorials/packaging-projects/): 1 hr
+    - [Python virtual environments](https://packaging.python.org/en/latest/tutorials/installing-packages/#creating-and-using-virtual-environments)
+
