@@ -307,4 +307,5 @@ Neopolitan
     - [test package upload](https://test.pypi.org/project/example-package-alyoshenka/) - might be able to see it before it deletes
 - trying to find good examples to model my packaging system: 1 hr
     - [not what I'm looking for](https://www.youtube.com/watch?v=GxCXiSkm6no)
+    - question: what happens if I make the code into a package as-is?
 
