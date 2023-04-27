@@ -296,3 +296,7 @@ Neopolitan:
         - [example repo](https://github.com/pallets/flask)
         - [good example repo](https://github.com/keras-team/keras/tree/master/keras)
 
+Dibiasky
+- working on making an available operations dropdown: 1 hr
+    - using [this](https://mui.com/material-ui/react-select/) component
+
