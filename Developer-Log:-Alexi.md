@@ -305,4 +305,5 @@ Neopolitan
 - [Python packaging tutorial](https://packaging.python.org/en/latest/tutorials/packaging-projects/): 1 hr
     - [Python virtual environments](https://packaging.python.org/en/latest/tutorials/installing-packages/#creating-and-using-virtual-environments)
     - [test package upload](https://test.pypi.org/project/example-package-alyoshenka/) - might be able to see it before it deletes
+- trying to find good examples to model my packaging system: 1 hr
 
