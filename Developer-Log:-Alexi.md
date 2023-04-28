@@ -309,4 +309,6 @@ Neopolitan
     - [not what I'm looking for](https://www.youtube.com/watch?v=GxCXiSkm6no)
     - question: what happens if I make the code into a package as-is? 
         - didn't work. was able to upload and install it though
+- building and uploading to PyPi: 1 hr
+    - works in virtualenv, needed to install pygame though
 
