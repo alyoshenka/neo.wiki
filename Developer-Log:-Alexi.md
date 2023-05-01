@@ -317,6 +317,9 @@ Neopolitan
 ## May: ?
 
 Neopolitan:
-- upload official package: 1 hr
+- upload official package: 2 hrs
     - [Check it out!](https://pypi.org/project/neopolitan/0.1.0/)
+
+https://user-images.githubusercontent.com/38815390/235481355-d68a4482-5063-4da7-bac1-ed0c60a8eb90.mp4
+
 
