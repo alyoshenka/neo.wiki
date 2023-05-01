@@ -162,7 +162,7 @@ Dibiasky
 
 ### logged 3/31: 10 hrs
 
-## Apr: ?
+## Apr: 57 hrs
 
 Dibiasky
 - same as above, more Redux: 1 hr
@@ -313,4 +313,6 @@ Neopolitan
     - works in virtualenv, needed to install pygame though
 
 ### logged 4/28: 17 hrs
+
+## May: ?
 
