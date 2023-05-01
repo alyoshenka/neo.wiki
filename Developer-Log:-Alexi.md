@@ -316,3 +316,7 @@ Neopolitan
 
 ## May: ?
 
+Neopolitan:
+- upload official package
+    - [Check it out!](https://pypi.org/project/neopolitan/0.1.0/)
+
