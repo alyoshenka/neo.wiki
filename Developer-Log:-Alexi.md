@@ -312,3 +312,5 @@ Neopolitan
 - building and uploading to PyPi: 1 hr
     - works in virtualenv, needed to install pygame though
 
+### logged 4/28: 17 hrs
+
