@@ -323,7 +323,7 @@ Neopolitan:
 https://user-images.githubusercontent.com/38815390/235481355-d68a4482-5063-4da7-bac1-ed0c60a8eb90.mp4
 
 Neo: 
-- integrate `neopolitan` package: 1 hr
+- integrate `neopolitan` package: 2 hrs
     - AWS IoT MQTT Test Client not loading
         - still doesn't work after clearing history and restarting computer. opening in private window works. no idea why
     - can run neopolitan from dibiasky (still WIP though)
