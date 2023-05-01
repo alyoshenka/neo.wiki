@@ -317,6 +317,6 @@ Neopolitan
 ## May: ?
 
 Neopolitan:
-- upload official package
+- upload official package: 1 hr
     - [Check it out!](https://pypi.org/project/neopolitan/0.1.0/)
 
