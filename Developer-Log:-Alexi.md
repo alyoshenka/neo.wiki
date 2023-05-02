@@ -334,4 +334,5 @@ Overall:
 - work on integrating the three repos together: 1 hr
 - added logging to Neopolitan and Neo: 1 hr
 - build routes between Dibiasky and Neo: 1 hr
+- team meeting: 1 hr
 
