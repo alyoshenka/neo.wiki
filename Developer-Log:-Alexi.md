@@ -335,4 +335,5 @@ Overall:
 - added logging to Neopolitan and Neo: 1 hr
 - build routes between Dibiasky and Neo: 1 hr
 - team meeting: 1 hr
+- Continue integrating - work on sending data to update display: 1 hr
 
