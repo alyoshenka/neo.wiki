@@ -341,6 +341,9 @@ Overall:
 
 https://user-images.githubusercontent.com/38815390/235954928-63d8fdaa-0867-4c91-b078-bc1365b896dd.mp4
 
-- operations documentation: 1 hr
+- operations documentation: 2 hrs
+    - [Neopolitan Operations](https://github.com/alyoshenka/neopolitan/blob/main/neopolitan/HowOperationsWork.md)
+    - [Neo Operations](https://github.com/alyoshenka/neo/blob/main/neo/HowOperationsWork.md)
+    - [Dibiasky Operations](https://github.com/alyoshenka/dibiasky/blob/main/src/app/operations/HowOperationsWork.md)
 
 
