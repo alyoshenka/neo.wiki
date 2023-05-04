@@ -42,6 +42,9 @@ Victor todo/direction
 - better documentation?? what files need it? tradeoff between everything having doc comments and making the code readable without
 
 ## The Update Operation Issue
+
+This part is a WIP. Maybe by writing it out I'll actually figure out how to solve the issue.
+
 Sending just commands is simple: either a) publish to a command-specific route or b) publish to a general commands route with a payload that specifies the command (how the application is currently designed). Originally the project was built to handle payloads that specify one operation and one piece of data. The question is: What if we need to send a larger piece of data? For example, sending a command that prints to the console is simple: 
 ```js
 export const echoCommand = { // command payload
