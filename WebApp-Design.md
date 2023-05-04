@@ -9,7 +9,7 @@ This is just about exactly what it looks like now:
 
 # Visual Design
 
-In terms of overall design, so long as all the 
+In terms of overall design, so long as all the [Needs](https://github.com/alyoshenka/neo/wiki/WebApp-Design#need-to-haves) and most of the [Really Wants](https://github.com/alyoshenka/neo/wiki/WebApp-Design#really-want-to-haves) are there, and it looks decent, the design can be anything.
 
 ## Need-to-Have's:
 - Log In/Out: 
