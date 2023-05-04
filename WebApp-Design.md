@@ -37,8 +37,49 @@ What does it need to do, in the end? See [project proposal](https://github.com/a
 
 # Where Does That Leave Us?
 Victor todo/direction
+- styling
+- break into components/organize app structure
+- better documentation?? what files need it? tradeoff between everything having doc comments and making the code readable without
 
 ## The Update Operation Issue
-todo
-
-
+Sending just commands is simple: either a) publish to a command-specific route or b) publish to a general commands route with a payload that specifies the command (how the application is currently designed). Originally the project was built to handle payloads that specify one operation and one piece of data. The question is: What if we need to send a larger piece of data? For example, sending a command that prints to the console is simple: 
+```js
+export const echoCommand = { // command payload
+  topic: topics.commandTopicResponse, // topic to send a success/failure response back to
+  action: { // action/operation data
+    cmd: 'say', // indicate that you want to print/echo something
+    data: 'hello' // the text to print/echo
+  }
+};
+```
+as is sending a command that runs the Neopolitan Test functionality:
+```js
+const neopolitanTest = {
+  const obj = {
+    topic: topics.commandTopicResponse,
+    action: {
+      cmd: 'neopolitan', // indicate that this should run using the neopolitan project
+      data: 'test' // run its 'test' functionality (open the board, display some words, close the board)
+    }
+  };
+  return obj;
+};
+```
+But what happens when you need to send a larger amount of data?
+```js
+const neopolitanUpdate = { // indicate that this should update the state of the Neopolitan operation
+  const obj = {
+    topic: topics.commandTopicResponse,
+    action: {
+      cmd: 'neopolitan', // indicate that this should run using the neopolitan project
+      data: 'update', // run its 'update' functionality
+      updateData: {
+        say: 'display a new message', // set the current message on the board
+        speed: 'fast', // set the scroll speed to fast
+        wrap: False, // indicate that when the message "scrolls off" it doesn't wrap back around
+    }
+  };
+  return obj;
+};
+```
+That's all well and good and makes sense: we can just add another field to the payload.
