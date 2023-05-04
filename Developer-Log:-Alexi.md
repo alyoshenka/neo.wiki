@@ -355,4 +355,5 @@ neopolitan
     - VSCode hangs when installing project dependencies (neopixel -> scipy,numpy)
     - try installing with default python version (3.7)
         - can't because it needs >=3.8
+        - what happens if I install it with 3.7 and run it with 3.8?
     - ~try installing troublesome packages on their own~
