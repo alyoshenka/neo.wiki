@@ -9,6 +9,8 @@ This is just about exactly what it looks like now:
 
 # Visual Design
 
+In terms of overall design, so long as all the 
+
 ## Need-to-Have's:
 - Log In/Out: 
     - Authentication is not so much of an issue as being able to track what use is performing what operations (for metrics). Ideally it would be nice to have "guest" functionality so that anyone could mess around with it without making an account. Maybe guests could only interact with the webpage and not be able to do anything that publishes to AWS?
@@ -32,5 +34,8 @@ This is just about exactly what it looks like now:
 
 # App Functionality
 What does it need to do, in the end? See [project proposal](https://github.com/alyoshenka/neo/wiki/New-Teammate-Onboarding#alexis-component).
+
+# Where Does That Leave Us?
+Victor todo/direction
 
 
