@@ -352,3 +352,4 @@ https://user-images.githubusercontent.com/38815390/235954928-63d8fdaa-0867-4c91-
 neopolitan
 - get package to work on Pi: 2 hrs
     - Python version issue
+    - VSCode hangs when installing project dependencies (neopixel -> scipy,numpy)
