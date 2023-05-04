@@ -349,4 +349,6 @@ https://user-images.githubusercontent.com/38815390/235954928-63d8fdaa-0867-4c91-
 - documentation: 3 hrs
     - come up with more direction and pass off to teammate
 
-
+neopolitan
+- get package to work on Pi: 1 hr
+    - Python version issue
