@@ -363,3 +363,7 @@ neopolitan
 neo
 - update logging and workflow: 1 hr
     - shouldn't have messed with CI. If it ain't broke...
+
+Dibiasky
+- deployed to custom domain: 1 hr
+    - www.alyoshenka.com
