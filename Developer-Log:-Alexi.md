@@ -357,4 +357,5 @@ neopolitan
         - can't because it needs >=3.8
         - what happens if I install it with 3.7 and run it with 3.8?
             - it installs, so does scipy. but will it run??
+            - it will not run.
     - ~try installing troublesome packages on their own~
