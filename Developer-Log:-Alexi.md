@@ -369,3 +369,8 @@ Dibiasky
     - www.alyoshenka.com
 
 ### logged 5/5: 23 hrs
+
+Dibiasky
+- working on deployment, setting custom domain: 1 hr
+Neo
+- Working with sub package logs: 1 hr
