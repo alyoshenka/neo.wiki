@@ -374,3 +374,6 @@ Dibiasky
 - working on deployment, setting custom domain: 1 hr
 Neo
 - Working with sub package logs: 1 hr
+
+Overall
+- Revisit project objectives, research AWS EventBridge for #3: 1 hr
