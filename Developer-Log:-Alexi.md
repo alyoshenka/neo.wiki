@@ -378,3 +378,7 @@ Neo
 Neo
 - Revisit project objectives, research AWS EventBridge for #3: 1 hr
 - practice triggering lambdas from MQTT and MQTT from lambdas: 1 hr
+- research setting up EventBridge Schedule from a Lambda: 1 hr
+
+Overall
+- team meeting: 2 hrs
