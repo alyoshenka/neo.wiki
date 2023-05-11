@@ -375,5 +375,6 @@ Dibiasky
 Neo
 - Working with sub package logs: 1 hr
 
-Overall
+Neo
 - Revisit project objectives, research AWS EventBridge for #3: 1 hr
+- practice triggering lambdas from MQTT and MQTT from lambdas: 1 hr
