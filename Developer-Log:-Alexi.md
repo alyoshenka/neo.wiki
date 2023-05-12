@@ -382,3 +382,4 @@ Neo
 
 Overall
 - team meeting: 2 hrs
+- look into using Step Functions instead: 1 hr
