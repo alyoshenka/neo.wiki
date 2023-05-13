@@ -387,4 +387,5 @@ Overall
 ### logged 5/12: 10 hrs
 
 Neopolitan
-- trying to get package to work: 1 hr
+- trying to get package to work: 2 hrs
+    - dealing with Python versions
