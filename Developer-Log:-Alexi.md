@@ -391,3 +391,6 @@ Neopolitan
     - dealing with Python versions
     - `sudo apt-get install python3-pyaudio`
     - `sudo apt install libatlas-base-dev`
+    - [neopixel dependencies](https://learn.adafruit.com/neopixels-on-raspberry-pi/python-usage)
+        - `sudo pip3 install rpi_ws281x adafruit-circuitpython-neopixel`
+        - ` sudo python3 -m pip install --force-reinstall adafruit-blinka`
