@@ -385,3 +385,6 @@ Overall
 - look into using Step Functions instead: 3 hrs
 
 ### logged 5/12: 10 hrs
+
+Neopolitan
+- trying to get package to work: 1 hr
