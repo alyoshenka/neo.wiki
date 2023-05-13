@@ -389,3 +389,4 @@ Overall
 Neopolitan
 - trying to get package to work: 2 hrs
     - dealing with Python versions
+    - `sudo apt-get install python3-pyaudio`
