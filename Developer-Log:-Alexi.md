@@ -398,3 +398,4 @@ Neopolitan
         - `sudo python3 -m pip uninstall neopixel`* issue was other `neopixel` library installed. it does something completely different
     - works, but not in venv
         - `sudo apt-get install python3-dev python3-rpi.gpio` didn't fix
+        - `pip install RPi.GPIO` worked
