@@ -395,3 +395,4 @@ Neopolitan
         - `sudo pip3 install rpi_ws281x adafruit-circuitpython-neopixel`
         - ` sudo python3 -m pip install --force-reinstall adafruit-blinka`
         - `pip3 install adafruit-circuitpython-neopixel`
+        - `sudo python3 -m pip uninstall neopixel`* issue was other `neopixel` library installed. it does something completely different
