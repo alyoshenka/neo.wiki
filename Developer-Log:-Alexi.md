@@ -399,3 +399,6 @@ Neopolitan
     - works, but not in venv
         - `sudo apt-get install python3-dev python3-rpi.gpio` didn't fix
         - `pip install RPi.GPIO` worked
+
+Neo
+- trigger Step Function that invokes a Lambda from an IoT Topic: 1 hr
