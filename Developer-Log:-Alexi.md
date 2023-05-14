@@ -402,3 +402,6 @@ Neopolitan
 
 Neo
 - trigger Step Function that invokes a Lambda from an IoT Topic: 1 hr
+
+Dibiasky:
+- add test button to schedule with an execution time: 1 hr
