@@ -387,7 +387,7 @@ Overall
 ### logged 5/12: 10 hrs
 
 Neopolitan
-- trying to get package to work: 2 hrs
+- trying to get package to work: 3 hrs
     - dealing with Python versions
     - `sudo apt-get install python3-pyaudio`
     - `sudo apt install libatlas-base-dev`
