@@ -400,8 +400,12 @@ Neopolitan
         - `sudo apt-get install python3-dev python3-rpi.gpio` didn't fix
         - `pip install RPi.GPIO` worked
 
-Neo
+Neo:
 - trigger Step Function that invokes a Lambda from an IoT Topic: 1 hr
 
 Dibiasky:
 - add test button to schedule with an execution time: 1 hr
+
+Neo:
+- work on publish -> lambda -> step function -> lambda pipeline: 1 hr
+    - [code](https://gist.github.com/alyoshenka/eefe9ad7b53b275c895f0dbe696694ec)
