@@ -68,7 +68,7 @@ This is not an exact copy of how these topics are created, only a rough example.
 - `action`: Object to hold the action values
     - `command`: What "program" to run the action in (ex. 'neopolitan', 'print')
     - `data`: Subcommand or argument (todo: rename) (ex. 'update', 'hello world')
-    - `options`: Additional array of options to include (ex [ say: 'hello world', scrollSpeed: 'slow', wrap: 'False' ])
+    - `options`: Additional array of options to include (ex. `[ say: 'hello world', scrollSpeed: 'slow', wrap: 'False' ]`)
 - `executeAt`: Time to execute the action
 
 ## Circular Message Passing
