@@ -14,6 +14,9 @@ AWS IoT communicates via [MQTT](https://aws.amazon.com/what-is/mqtt/) using [top
         - `hubble/`: Specific to Alexi's Pi
             - `req/`: Request that a command be performed
             - `res/`: Send a result of the performed command (success/failure); included in the request payload
+        - `schedule/`: Relating to scheduling commands to be run later
+            - `req/`: Request that a command be scheduled
+            - `res/`: Response topic for success/failure messages
 ### AWS-Defined Topics
 - `$aws/events/presence/connected/{deviceId}`: Fires when the device connects
 - `$aws/events/presence/disconnected/{deviceId}`: Fires when the device disconnects
