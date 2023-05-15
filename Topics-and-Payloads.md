@@ -45,6 +45,23 @@ export const hubbleRunNeopixeltest = {
 };
 ```
 
+#### Schedule Payloads
+When scheduling a command to be run sometime in the future, the following information is needed (required*):
+- *The time to execute the command
+- *The command to execute
+    - And any additional data needed for that command
+- A response topic to send success/failure messages
+```js
+const exampleSchedulePayload = {
+  responseTopic: '/cmd/neo/schedule/res',
+  action: {
+    command: 'update display',
+    data: 'say "hello world"'
+  },
+  executeAt: '2023-05-15T14:49:00Z'
+};
+```
+
 
 ## Circular Message Passing
 ### Get Available Operations
