@@ -63,6 +63,14 @@ const exampleSchedulePayload = {
 ```
 This is not an exact copy of how these topics are created, only a rough example.
 
+#### Command Payload Tree
+- `responseTopic`: Topic to send success/failure messages to
+- `action`: Object to hold the action values
+    - `command`: What "program" to run the action in (ex. 'neopolitan', 'print')
+    - `data`: Subcommand or argument (todo: rename) (ex. 'update', 'hello world')
+    - `options`: Additional array of options to include (ex [ say: 'hello world', scrollSpeed: 'slow', wrap: 'False' ])
+- `executeAt`: Time to execute the action
+
 ## Circular Message Passing
 ### Get Available Operations
 How does Dibiasky know what operations Neo/IoT Devices can perform? We need this information to populate our payloads for later operation requests as well as display what all can be done.
