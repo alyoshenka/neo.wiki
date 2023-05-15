@@ -409,3 +409,4 @@ Dibiasky:
 Neo:
 - work on publish -> lambda -> step function -> lambda pipeline: 1 hr
     - [code](https://gist.github.com/alyoshenka/eefe9ad7b53b275c895f0dbe696694ec)
+- redesign topics and payloads: 1 hr
