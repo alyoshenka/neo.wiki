@@ -413,3 +413,6 @@ Neo:
 
 Dibiasky:
 - update to work with new payload design: 1 hr
+
+Neo:
+- brainstorm how to interface between React and DynamoDB: 1 hr
