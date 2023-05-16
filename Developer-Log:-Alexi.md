@@ -416,3 +416,6 @@ Dibiasky:
 
 Neo:
 - brainstorm how to interface between React and DynamoDB: 1 hr
+
+Dibiasky:
+- add schedule button: 1 hr
