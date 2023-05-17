@@ -420,3 +420,6 @@ Neo:
 Dibiasky:
 - add schedule button: 1 hr
 - hook in schedule button to publish to MQTT: 1 hr
+
+Neo:
+- lambda to validate operation and add to database: 1 hr
