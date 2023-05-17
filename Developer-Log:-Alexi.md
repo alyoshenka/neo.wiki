@@ -419,3 +419,4 @@ Neo:
 
 Dibiasky:
 - add schedule button: 1 hr
+- hook in schedule button to publish to MQTT: 1 hr
