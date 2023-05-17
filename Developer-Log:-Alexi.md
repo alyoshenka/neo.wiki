@@ -424,3 +424,4 @@ Dibiasky:
 Neo:
 - lambda to validate operation and add to database: 1 hr
 - lambda to get scheduled operations database: 1 hr
+- work on publishing to actual operation lambda: 1 hr
