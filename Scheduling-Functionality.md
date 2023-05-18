@@ -17,5 +17,5 @@ const scheduledOperation = { // The payload to send
     }
 };
 ```
-1. The operation is published to the topic: `publish(publishTopic, scheduledOperation);`
+3. The operation is published to the topic: `publish(publishTopic, scheduledOperation);`
 1. 
