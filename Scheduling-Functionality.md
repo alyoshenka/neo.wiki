@@ -4,7 +4,7 @@ As a user, I want to be able to select an operation, then select a time, then ha
 1. This data is formatted into a topic:
 ```js
 const publishTopic = 'cmd/neo/schedule/req' // The topic to send this request to
-const scheduledOperation = {
+const scheduledOperation = { // The payload to send
     responseTopic: 'cmd/neo/schedule/res', // The topic to send a success/failure message of the scheduling process to
     executeAt: '', // The time for the operation to run
     operationTopic: 'cmd/neo/hubble/req', // The topic to publish the operation to
@@ -13,7 +13,9 @@ const scheduledOperation = {
         module: 'neopolitan', // The module operation
         subCommand: 'update', // Additional (optional) data the operation needs
         friendlyName: 'Run Neopolitan Update with Options', // Optional display name
-        options: [ say: 'hello world', speed: 'fast', 'wrap': True ],
+        options: [ say: 'hello world', speed: 'fast', 'wrap': True ], // Additional options, if required by the operation
     }
 };
 ```
+1. The operation is published to the topic: `publish(publishTopic, scheduledOperation);`
+1. 
