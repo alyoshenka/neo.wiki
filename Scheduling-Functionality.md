@@ -18,5 +18,16 @@ const scheduledOperation = { // The payload to send
 };
 ```
 3. The operation is published to the topic: `publish(publishTopic, scheduledOperation);`
-1. An IoT Topic Rule receives the payload: `Manage` -> `Message routing` -> `Rules`, selects from it, then invokes a lambda using the payload selected using SQL
-    - `TimeDataToLambda`: `SELECT * FROM '/cmd/neo/schedule/req` -> `ReceiveScheduleFunction`
+1. An IoT Topic Rule receives the payload: `Manage` -> `Message routing` -> `Rules`, selects from it, then invokes a Lambda using the payload selected using SQL
+    - `TimeDataToLambda`: `SELECT * FROM '/cmd/neo/schedule/req'` -> `ReceiveScheduleFunction`
+1. The Lambda Function processes the payload
+    1. The payload is validated and a response is generated
+        1. The presence of an `executeAt` field is ensured
+        1. It is ensured that the value of the `executeAt` field is a datetime in the future
+    - If the payload was valid
+        1. The operation is added to the DynamoDB Table
+            ```
+            test
+            ```
+    - If the payload was invalid
+        - A failure message is sent to the `responseTopic` field
