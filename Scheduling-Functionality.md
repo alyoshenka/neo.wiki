@@ -18,4 +18,5 @@ const scheduledOperation = { // The payload to send
 };
 ```
 3. The operation is published to the topic: `publish(publishTopic, scheduledOperation);`
-1. 
+1. An IoT Topic Rule receives the payload: `Manage` -> `Message routing` -> `Rules`, selects from it, then invokes a lambda using the payload selected using SQL
+    - `TimeDataToLambda`: `SELECT * FROM '/cmd/neo/schedule/req` -> `ReceiveScheduleFunction`
