@@ -1,7 +1,7 @@
 As a user, I want to be able to select an operation, then select a time, then have that operation be performed at that time. For example, I could schedule the LED board to print a message saying "Welcome home from school roommates, there is food on the stove please help yourself" at 3pm tomorrow. From a technical perspective, how is this achieved?
 
 1. Operation and schedule data are input via the Dibiasky web application
-1. This data is formatted into a topic:
+1. This data is formatted into a topic
 ```js
 const publishTopic = 'cmd/neo/schedule/req' // The topic to send this request to
 const scheduledOperation = { // The payload to send
@@ -26,8 +26,16 @@ const scheduledOperation = { // The payload to send
         1. It is ensured that the value of the `executeAt` field is a datetime in the future
     - If the payload was valid
         1. The operation is added to the DynamoDB Table
+            ```py
+            dynamodb.put_item(TableName='ScheduledOperations', Item={
+                'scheduleID':{'S': str(uuid.uuid1())}, 
+                'executeAt':{'S': event['executeAt']}, 
+                'operationTopic': {'S': event['operationTopic']},
+                'operation':{'S': event['operation']}
+            )
             ```
-            test
-            ```
+        1. The Lambda Function `PublishScheduledOperationsDBContents` is invoked, which publishes the items of the Table to `dt/neo/scheduled/res`
+            - todo: link function code Gist
+        1. The Step Function `MQTTWaitThenSendBack` is invoked and passed the original payload
     - If the payload was invalid
         - A failure message is sent to the `responseTopic` field
