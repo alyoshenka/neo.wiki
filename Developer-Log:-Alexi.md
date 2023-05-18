@@ -426,3 +426,6 @@ Neo:
 - lambda to get scheduled operations database: 1 hr
 - work on publishing to actual operation lambda: 1 hr
 - document [Scheduling Functionality](https://github.com/alyoshenka/neo/wiki/Scheduling-Functionality): 1 hr
+
+Overall:
+- make sure everything is working to prepare for presentation videos: 1 hr
