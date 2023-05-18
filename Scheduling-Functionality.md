@@ -37,5 +37,11 @@ const scheduledOperation = { // The payload to send
         1. The Lambda Function `PublishScheduledOperationsDBContents` is invoked, which publishes the items of the Table to `dt/neo/scheduled/res`
             - todo: link function code Gist
         1. The Step Function `MQTTWaitThenSendBack` is invoked and passed the original payload
+            - todo: should only be passed a subset of the og event
+            1. This function waits until the specified time
+            1. Then invokes the `TestPublishToMQTT` Lamda Function, passing it the same payload
+                - todo: rename
+                1. This function publishes the `operation` as a payload to the `operationTopic` payload
+        1. A success/failure message is published to `responseTopic`
     - If the payload was invalid
         - A failure message is sent to the `responseTopic` field
