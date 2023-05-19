@@ -40,7 +40,6 @@ const scheduledOperation = { // The payload to send
             - todo: should only be passed a subset of the og event
             1. This function waits until the specified time
             1. Then invokes the `TestPublishToMQTT` Lamda Function, passing it the same payload
-                - todo: rename
                 1. This function publishes the `operation` as a payload to the `operationTopic` payload
         1. A success/failure message is published to `responseTopic`
     - If the payload was invalid
