@@ -430,4 +430,4 @@ Neo:
 Overall:
 - make sure everything is working to prepare for presentation videos: 1 hr
 - make sure AWS code matches my documentation: 2 hrs
-- test and debug entire scheduling pipeline: 1 hr
+- test and debug entire scheduling pipeline: 2 hrs
