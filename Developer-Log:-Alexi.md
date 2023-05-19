@@ -429,3 +429,4 @@ Neo:
 
 Overall:
 - make sure everything is working to prepare for presentation videos: 1 hr
+- make sure AWS code matches my documentation: 1 hr
