@@ -435,3 +435,6 @@ Overall:
 - midterm presentation slideshow outline: 1 hr
 
 ### logged 5/19: 23 hrs
+
+Dibiasky:
+- add timepicker and make datetime inputs update `commandTime` value: 1 hr
