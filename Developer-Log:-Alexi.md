@@ -431,4 +431,5 @@ Overall:
 - make sure everything is working to prepare for presentation videos: 1 hr
 - make sure AWS code matches my documentation: 2 hrs
 - test and debug entire scheduling pipeline: 2 hrs
-    - It works! I can schedule board events and have them run in the future.
+    - It works! I can schedule board events and have them run in the future
+- midterm presentation slideshow outline: 1 hr
