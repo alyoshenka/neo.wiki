@@ -441,3 +441,4 @@ Dibiasky:
 
 Neopolitan:
 - update readme to document code usage: 1 hr
+- add demo code and videos: 2 hrs
