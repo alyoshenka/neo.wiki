@@ -438,3 +438,6 @@ Overall:
 
 Dibiasky:
 - add timepicker and make datetime inputs update `commandTime` value: 1 hr
+
+Neopolitan:
+- update readme to document code usage: 1 hr
