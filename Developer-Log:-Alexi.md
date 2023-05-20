@@ -433,3 +433,5 @@ Overall:
 - test and debug entire scheduling pipeline: 2 hrs
     - It works! I can schedule board events and have them run in the future
 - midterm presentation slideshow outline: 1 hr
+
+### logged 5/19: 23 hrs
