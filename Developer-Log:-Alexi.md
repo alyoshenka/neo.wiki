@@ -443,3 +443,6 @@ Neopolitan:
 - update readme to document code usage: 1 hr
 - add demo code and videos: 2 hrs
 - update readme usage documentation: 1 hr
+
+Neo:
+- delete past items from database when its contents are queried: 1 hr
