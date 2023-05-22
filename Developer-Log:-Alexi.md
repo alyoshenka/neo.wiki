@@ -449,3 +449,4 @@ Neo:
 
 Dibiasky:
 - try to get Amplify to work with DynamoDB: 2 hrs
+- use AWS SDK instead: 1 hr
