@@ -446,3 +446,6 @@ Neopolitan:
 
 Neo:
 - delete past items from database when its contents are queried: 1 hr
+
+Dibiasky:
+- try to get Amplify to work with DynamoDB: 1 hr
