@@ -454,3 +454,6 @@ Dibiasky:
 
 Overall:
 - working on midterm presentation: 2 hrs
+
+Dibiasky:
+- work on setting both update options and scheduled time: 1 hr
