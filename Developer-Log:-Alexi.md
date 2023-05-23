@@ -453,4 +453,4 @@ Dibiasky:
 - update datetime picker for better UX: 1 hr
 
 Overall:
-- working on midterm presentation: 1 hr
+- working on midterm presentation: 2 hrs
