@@ -464,3 +464,4 @@ Overall:
 - small fixes for presentation: 1 hr
 - making diagrams: 1 hr
 - team meeting: 1 hr
+- add demo videos: 1 hr
