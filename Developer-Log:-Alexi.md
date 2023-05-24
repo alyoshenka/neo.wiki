@@ -465,3 +465,6 @@ Overall:
 - making diagrams: 1 hr
 - team meeting: 1 hr
 - add demo videos: 1 hr
+
+Dibiasky:
+- try to make it so that you can update a scheduled operation: 1 hr
