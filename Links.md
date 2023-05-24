@@ -1,5 +1,5 @@
 ## Project Repositories
--[Neo](https://github.com/alyoshenka/neo#project-neo)
+- [Neo](https://github.com/alyoshenka/neo#project-neo)
     - Main project repository for handling AWS and local device connections, as well as project resources
 - [Dibiasky](https://github.com/alyoshenka/dibiasky#dibiasky)
     - Web application for interfacing between AWS and local devices
