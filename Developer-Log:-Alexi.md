@@ -471,3 +471,7 @@ Overall:
 
 Dibiasky:
 - try to make it so that you can update a scheduled operation: 1 hr
+
+Overall:
+- team meeting, presentation prep: 1 hr
+- midterm presentations: 2 hrs
