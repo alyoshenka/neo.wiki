@@ -457,3 +457,6 @@ Overall:
 
 Dibiasky:
 - work on setting both update options and scheduled time: 1 hr
+
+Overall:
+- set up demo account for presentation: 1 hr
