@@ -444,6 +444,9 @@ Neopolitan:
 - add demo code and videos: 2 hrs
 - update readme usage documentation: 1 hr
 
+Dibiasky:
+- allow deletion of scheduled items: 2 hrs
+
 Neo:
 - delete past items from database when its contents are queried: 1 hr
 
