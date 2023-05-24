@@ -462,3 +462,5 @@ Overall:
 - set up demo account for presentation: 1 hr
     - looks like it will take too much time to get it working for presentations tonight
 - small fixes for presentation: 1 hr
+- making diagrams: 1 hr
+- team meeting: 1 hr
