@@ -475,3 +475,6 @@ Dibiasky:
 Overall:
 - team meeting, presentation prep: 1 hr
 - midterm presentations: 2 hrs
+
+Dibiasky:
+- working on updating scheduled operation, little tweaks: 1 hr
