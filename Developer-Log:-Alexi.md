@@ -479,3 +479,6 @@ Overall:
 Dibiasky:
 - working on updating scheduled operation, little tweaks: 1 hr
 - start integrating Victor's changes: 1 hr
+
+Overall:
+- re-prioritize important issues and make a game plan for tech showcase: 1 hr
