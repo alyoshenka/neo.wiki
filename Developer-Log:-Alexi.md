@@ -488,3 +488,5 @@ Dibiasky:
 
 Overall:
 - team meeting: 3 hrs
+
+### logged 5/26: 32 hrs
