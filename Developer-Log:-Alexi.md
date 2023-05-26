@@ -314,7 +314,7 @@ Neopolitan
 
 ### logged 4/28: 17 hrs
 
-## May: ?
+## May: 88 hrs
 
 Neopolitan:
 - upload official package: 2 hrs
