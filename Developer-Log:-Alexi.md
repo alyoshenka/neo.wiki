@@ -482,3 +482,6 @@ Dibiasky:
 
 Overall:
 - re-prioritize important issues and make a game plan for tech showcase: 1 hr
+
+Dibiasky:
+- restructure folders: 1 hr
