@@ -487,4 +487,4 @@ Dibiasky:
 - restructure folders: 1 hr
 
 Overall:
-- team meeting: 1 hr
+- team meeting: 3 hrs
