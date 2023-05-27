@@ -490,3 +490,6 @@ Overall:
 - team meeting: 3 hrs
 
 ### logged 5/26: 32 hrs
+
+Overall:
+- playing around with getting stock ticker to work: 1 hr
