@@ -493,3 +493,6 @@ Overall:
 
 Overall:
 - playing around with getting stock ticker to work: 3 hrs
+
+Dibiasky:
+- debugging issue where options disappear: 1 hr
