@@ -492,4 +492,4 @@ Overall:
 ### logged 5/26: 32 hrs
 
 Overall:
-- playing around with getting stock ticker to work: 2 hrs
+- playing around with getting stock ticker to work: 3 hrs
