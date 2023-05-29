@@ -496,3 +496,6 @@ Overall:
 
 Dibiasky:
 - debugging issue where options disappear: 1 hr
+
+Overall:
+- some general brainstorming and playing around: 1 hr
