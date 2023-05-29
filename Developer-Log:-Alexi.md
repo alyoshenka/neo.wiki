@@ -499,4 +499,4 @@ Dibiasky:
 
 Overall:
 - some general brainstorming and playing around: 1 hr
-- adding some more demos: 1 hr
+- adding some more demos: 2 hrs
