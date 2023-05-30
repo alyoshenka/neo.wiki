@@ -501,3 +501,6 @@ Overall:
 - some general brainstorming and playing around: 1 hr
 - adding some more demos: 2 hrs
 - made simple stock ticker display: 1 hr
+
+Dibiasky:
+- work on deleting step function along with scheduled operation: 1 hr
