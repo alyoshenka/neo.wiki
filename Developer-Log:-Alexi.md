@@ -504,3 +504,6 @@ Overall:
 
 Dibiasky:
 - work on deleting step function along with scheduled operation: 3 hrs
+
+Overall:
+- team meeting: 1 hr
