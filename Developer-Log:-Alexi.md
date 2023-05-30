@@ -503,4 +503,4 @@ Overall:
 - made simple stock ticker display: 1 hr
 
 Dibiasky:
-- work on deleting step function along with scheduled operation: 1 hr
+- work on deleting step function along with scheduled operation: 2 hrs
