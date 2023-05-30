@@ -507,3 +507,4 @@ Dibiasky:
 
 Overall:
 - team meeting: 1 hr
+- messing around, fixing tiny things: 1 hr
