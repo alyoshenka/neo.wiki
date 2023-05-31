@@ -508,3 +508,8 @@ Dibiasky:
 Overall:
 - team meeting: 1 hr
 - messing around, fixing tiny things: 1 hr
+
+## All Milestones Acheived
+
+Dibiasky: 
+- change connectionstatus to Redux: 1 hr
