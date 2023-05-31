@@ -514,3 +514,4 @@ Overall:
 Dibiasky: 
 - change connectionstatus to Redux: 1 hr
 - trying to add demo user: 1 hr
+- broke Auth - swapped auth and unauth roles because I didn't read carefully. fixed: 1 hr
