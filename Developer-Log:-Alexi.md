@@ -515,3 +515,7 @@ Dibiasky:
 - change connectionstatus to Redux: 1 hr
 - trying to add demo user: 1 hr
 - broke Auth - swapped auth and unauth roles because I didn't read carefully. fixed: 1 hr
+    1. Make new user
+    1. Verify new user
+    1. Get user credentials
+    1. Attach policy to identity ID
