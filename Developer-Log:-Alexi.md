@@ -513,3 +513,4 @@ Overall:
 
 Dibiasky: 
 - change connectionstatus to Redux: 1 hr
+- trying to add demo user: 1 hr
