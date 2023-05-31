@@ -509,7 +509,8 @@ Overall:
 - team meeting: 1 hr
 - messing around, fixing tiny things: 1 hr
 
-## 200 Hours: All Milestones Achieved
+## 200 Hours
+## All Milestones Achieved
 
 Dibiasky: 
 - change connectionstatus to Redux: 1 hr
