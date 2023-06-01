@@ -86,8 +86,9 @@ const neopolitanOperationRequest = {
     options: { // Additional data for the operation
       say: 'Hello world!', // In this case, message to display
       speed: 'fast', // In this case, scroll speed
-      wrap: false, // In this case, whether the display should wrap around
-  },
+      wrap: false // In this case, whether the display should wrap around
+    }
+  }
 };
 ```
 This is not an exact copy of how these topics are created, only a rough example.
