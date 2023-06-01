@@ -40,14 +40,14 @@ Both Neo and Dibiasky essentially need to agree on how payloads are structured.
 ```python
 OPERATIONS = [
   {
-        "module": "neopolitan",
-        "subCommand": "open",
-        "friendlyName": "o Open Neopolitan Display"
+        "module": "neopolitan", # Run this operation with neopolitan
+        "subCommand": "open", # Command mapping within the module
+        "friendlyName": "Open Neopolitan Display" # Simple display name
     },
     {
         "module": "neopolitan",
         "subCommand": "close",
-        "friendlyName": "x Close Neopolitan Display"
+        "friendlyName": "Close Neopolitan Display"
     }, ...
 ]
 ```
