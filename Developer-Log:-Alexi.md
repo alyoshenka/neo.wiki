@@ -490,6 +490,8 @@ Overall:
 - team meeting: 3 hrs
 
 ### logged 5/26: 32 hrs
+## 200 Hours
+## All Milestones Achieved
 
 Overall:
 - playing around with getting stock ticker to work: 3 hrs
@@ -508,9 +510,6 @@ Dibiasky:
 Overall:
 - team meeting: 1 hr
 - messing around, fixing tiny things: 1 hr
-
-## 200 Hours
-## All Milestones Achieved
 
 Dibiasky: 
 - change connectionstatus to Redux: 1 hr
