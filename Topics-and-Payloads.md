@@ -76,13 +76,18 @@ When scheduling a command to be run sometime in the future, the following inform
     - And any additional data needed for that command
 - A response topic to send success/failure messages
 ```js
-const exampleSchedulePayload = {
-  responseTopic: '/cmd/neo/schedule/res',
-  action: {
-    command: 'update display',
-    data: 'say "hello world"'
+const neopolitanOperationRequest = {
+  responseTopic: '/cmd/neo/schedule/res', // Send success/failure
+  publishTopic: 'cmd/neo/hubble/req', // Send the message to the IoT device
+    executeAt: '2023-05-15T14:49:00Z', // Execution time
+  operation: { // Operation to run
+    friendlyName: 'Run Neopolitan Update', // Display name
+    module: 'neopolitan', // Submodule
+    options: { // Additional data for the operation
+      say: 'Hello world!', // In this case, message to display
+      speed: 'fast', // In this case, scroll speed
+      wrap: false, // In this case, whether the display should wrap around
   },
-  executeAt: '2023-05-15T14:49:00Z'
 };
 ```
 This is not an exact copy of how these topics are created, only a rough example.
