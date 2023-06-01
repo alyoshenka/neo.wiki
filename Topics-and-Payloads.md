@@ -33,9 +33,7 @@ AWS IoT communicates via [MQTT](https://aws.amazon.com/what-is/mqtt/) using [top
 ## Payloads
 Both Neo and Dibiasky essentially need to agree on how payloads are structured.
 
-### Examples
-
-#### Command Payloads
+### Command Payloads
 `neo` defines available operations:
 ```python 
 # const.py
@@ -55,7 +53,7 @@ OPERATIONS = [
 
 To run an operation, Dibiasky needs to send a message containing 1) that the intent is to run an operation 2) the operation to run and 3) the topic to publish its success/failure to.
 
-#### Schedule Payloads
+### Schedule Payloads
 When scheduling a command to be run sometime in the future, the following information is needed:
 - A response topic to send success/failure messages
 - The topic to send the operation to
