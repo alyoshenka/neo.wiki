@@ -37,7 +37,7 @@ Both Neo and Dibiasky essentially need to agree on how payloads are structured.
 
 #### Command Payloads
 `neo` defines available operations:
-```python
+```python const.py
 OPERATIONS = [
   {
         "module": "neopolitan", # Run this operation with neopolitan
