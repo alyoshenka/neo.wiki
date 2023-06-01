@@ -79,6 +79,15 @@ const neopolitanOperationRequest = {
 };
 ```
 
+## Topic Routing
+AWS allows the triggering of other services on publish to specific topics
+- `cmd/neo/schedule/req` -> ReceiveScheduleFunction
+    - Lambda function to schedule an operation
+- `dt/neo/scheduled/req` -> PublishScheduledOperationsDBContents
+    - Lambda function to publish scheduled operations from a database
+- `cmd/neo/schedule/del/req` -> DeleteScheduledOperation
+    - Lambda function to delete a scheduled function from the database
+
 ## Circular Message Passing
 ### Get Available Operations
 How does Dibiasky know what operations Neo/IoT Devices can perform? We need this information to populate our payloads for later operation requests as well as display what all can be done.
