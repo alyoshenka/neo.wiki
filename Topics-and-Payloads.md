@@ -53,21 +53,7 @@ OPERATIONS = [
 ]
 ```
 
-To run an operation, Dibiasky needs to send a message containing 1) that the intent is to run an operation 2) the operation to run and 3) the topic to publish its success/failure to. This looks like this: 
-```js
-// define the payload object
-export const hubbleRunNeopixeltest = {
-  // topic to publish success/failure
-  topic: topics.hubbleCommandRes,
-  // define the command data object
-  action: {
-    // run a script in the terminal
-    cmd: 'run',
-    // script to run
-    data: 'neopixeltest'
-  }
-};
-```
+To run an operation, Dibiasky needs to send a message containing 1) that the intent is to run an operation 2) the operation to run and 3) the topic to publish its success/failure to.
 
 #### Schedule Payloads
 When scheduling a command to be run sometime in the future, the following information is needed:
@@ -76,14 +62,15 @@ When scheduling a command to be run sometime in the future, the following inform
 - The time to execute the command
 - The command to execute
     - And any additional data needed for that command
+\* Required for all commands
 ```js
 const neopolitanOperationRequest = {
   responseTopic: '/cmd/neo/schedule/res', // Send success/failure
   publishTopic: 'cmd/neo/hubble/req', // Send the message to the IoT device
   executeAt: '2023-05-15T14:49:00Z', // Execution time
-  operation: { // Operation to run
+  operation*: { // Operation to run
     friendlyName: 'Run Neopolitan Update', // Display name
-    module: 'neopolitan', // Submodule
+    module*: 'neopolitan', // Submodule
     options: { // Additional data for the operation
       say: 'Hello world!', // In this case, message to display
       speed: 'fast', // In this case, scroll speed
