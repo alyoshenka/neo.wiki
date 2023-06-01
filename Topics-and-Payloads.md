@@ -70,7 +70,7 @@ export const hubbleRunNeopixeltest = {
 ```
 
 #### Schedule Payloads
-When scheduling a command to be run sometime in the future, the following information is needed (*required):
+When scheduling a command to be run sometime in the future, the following information is needed:
 - *The time to execute the command
 - *The command to execute
     - And any additional data needed for that command
@@ -79,7 +79,7 @@ When scheduling a command to be run sometime in the future, the following inform
 const neopolitanOperationRequest = {
   responseTopic: '/cmd/neo/schedule/res', // Send success/failure
   publishTopic: 'cmd/neo/hubble/req', // Send the message to the IoT device
-    executeAt: '2023-05-15T14:49:00Z', // Execution time
+  executeAt: '2023-05-15T14:49:00Z', // Execution time
   operation: { // Operation to run
     friendlyName: 'Run Neopolitan Update', // Display name
     module: 'neopolitan', // Submodule
