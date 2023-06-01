@@ -523,3 +523,4 @@ Dibiasky:
 
 Overall:
 - project organization, presentation prep: 1 hr
+- work on Topics and Payloads documentation: 1 hr
