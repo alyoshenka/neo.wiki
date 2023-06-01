@@ -9,6 +9,12 @@ AWS IoT communicates via [MQTT](https://aws.amazon.com/what-is/mqtt/) using [top
             - `hubble/`: Specific to Alexi's Pi
                 - `req/`: Request that data be queried/retrieved
                 - `res/`: Location to send this data; included in the request payload
+        - `scheduled/`: Scheduled operations
+            - `req/`: Request scheduled operations
+            - `res/`: Respond with scheduled operations
+        - `heartbeat/`: Query which devices are connected
+            - `req/`: Send a request to devices to broadcast if they are connected
+            - `res/`: Connected devices broadcast here
 - `cmd/`: used to send commands
     - `neo/`: Commands relating to this project. Kind of redundant here, but encapsulates so that other (future) projects won't interfere
         - `hubble/`: Specific to Alexi's Pi
@@ -17,6 +23,9 @@ AWS IoT communicates via [MQTT](https://aws.amazon.com/what-is/mqtt/) using [top
         - `schedule/`: Relating to scheduling commands to be run later
             - `req/`: Request that a command be scheduled
             - `res/`: Response topic for success/failure messages
+            - `del/`: Delete a scheduled operation
+                - `req/`: Request that a scheduled operation be deleted
+                - `res/`: Response topic for success/failure message
 ### AWS-Defined Topics
 - `$aws/events/presence/connected/{deviceId}`: Fires when the device connects
 - `$aws/events/presence/disconnected/{deviceId}`: Fires when the device disconnects
