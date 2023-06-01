@@ -525,3 +525,7 @@ Overall:
 - project organization, presentation prep: 1 hr
 - work on Topics and Payloads documentation: 1 hr
 - messing around with stock ticker: 1 hr
+- team meeting about tech showcase: 1 hr
+
+Dibiasky:
+- fix connection status issue: 1 hr
