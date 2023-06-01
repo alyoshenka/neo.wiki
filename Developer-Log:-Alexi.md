@@ -521,3 +521,6 @@ Dibiasky:
     1. Get user credentials
     1. Attach policy to identity ID
 - connected devices when opening web app second; heartbeats kinda: 1 hr
+
+Overall:
+- project organization, presentation prep: 1 hr
