@@ -36,7 +36,21 @@ Both Neo and Dibiasky essentially need to agree on how payloads are structured.
 ### Examples
 
 #### Command Payloads
-This section will likely be revised, but this is how it works at present. This is kind of all just held together with duct tape and prayers right now, instead of being a robust and well-designed system. todo: make this better
+`neo` defines available operations:
+```python
+OPERATIONS = [
+  {
+        "module": "neopolitan",
+        "subCommand": "open",
+        "friendlyName": "o Open Neopolitan Display"
+    },
+    {
+        "module": "neopolitan",
+        "subCommand": "close",
+        "friendlyName": "x Close Neopolitan Display"
+    }, ...
+]
+```
 
 To run an operation, Dibiasky needs to send a message containing 1) that the intent is to run an operation 2) the operation to run and 3) the topic to publish its success/failure to. This looks like this: 
 ```js
