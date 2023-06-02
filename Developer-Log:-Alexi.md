@@ -529,3 +529,6 @@ Overall:
 
 Dibiasky:
 - fix connection status issue: 1 hr
+
+Overall:
+- buy materials to make LED board case: 1 hr
