@@ -532,3 +532,4 @@ Dibiasky:
 
 Overall:
 - buy materials to make LED board case: 1 hr
+- work on LED board case: 2 hrs
