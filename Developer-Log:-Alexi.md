@@ -549,3 +549,6 @@ Neo:
 
 Overall: 
 - team meeting: 1 hr
+
+Neo:
+- small bug fixes: 1 hr
