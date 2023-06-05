@@ -541,3 +541,4 @@ Overall:
 - work on wiring: 1 hr
 - working on case: 2 hrs
 - architecture diagrams: 1 hr
+- tech showcase presentation writing: 1 hr
