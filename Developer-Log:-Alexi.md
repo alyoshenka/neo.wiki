@@ -540,3 +540,4 @@ Overall:
 - work on case: 1 hr
 - work on wiring: 1 hr
 - working on case: 2 hrs
+- architecture diagrams: 1 hr
