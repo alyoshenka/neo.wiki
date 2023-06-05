@@ -548,4 +548,4 @@ Neo:
 - clean exit of stockticker: 1 hr
 
 Overall: 
-- team meeting?
+- team meeting: 1 hr
