@@ -534,7 +534,8 @@ Overall:
 - buy materials to make LED board case: 1 hr
 - work on LED board case: 2 hrs
 
-### Logged 6/2: 25 hrs
+## June: ? hrs
+### logged 6/2: 25 hrs
 
 Overall:
 - work on case: 1 hr
