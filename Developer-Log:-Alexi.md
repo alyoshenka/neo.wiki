@@ -542,3 +542,9 @@ Overall:
 - working on case: 2 hrs
 - architecture diagrams: 1 hr
 - tech showcase presentation writing: 1 hr
+
+Neo:
+- clean exit of stockticker: 1 hr
+
+Overall: 
+- team meeting?
