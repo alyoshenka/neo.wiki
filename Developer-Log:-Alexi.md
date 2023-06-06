@@ -552,3 +552,7 @@ Overall:
 
 Neo:
 - small bug fixes: 1 hr
+
+Overall:
+- rebuilding display case: 3 hrs
+- trying to fix wiring mistake: 1 hr
