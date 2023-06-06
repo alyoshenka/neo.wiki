@@ -558,3 +558,4 @@ Overall:
 - trying to fix wiring mistake: 1 hr
 - documentation, working on final presentation: 1 hr
 - rewiring, trying to fix board: 1 hr
+- soldering and assembling board: 1 hr
