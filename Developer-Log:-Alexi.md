@@ -556,3 +556,4 @@ Neo:
 Overall:
 - rebuilding display case: 3 hrs
 - trying to fix wiring mistake: 1 hr
+- documentation, working on final presentation: 1 hr
