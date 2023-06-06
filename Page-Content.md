@@ -1,0 +1,39 @@
+## Home
+
+quick n dirty elevator pitch and directions to learn more
+
+Project Neo
+
+Display text on an LED board.
+
+Check out [About]() to learn more, [Examples]() to see how it can be utilized, or [Operations]() to try it out for yourself!
+
+## About
+
+giant page with all the gooey stuff
+
+### What is this project, exactly?
+
+This project allows you to specify messages and have them be displayed on an LED board, either instantaneously or at a scheduled time in the future, even while away from your local network. 
+
+### Components and Architecture
+
+add diagrams
+
+#### Repositories
+
+### Additional Reading
+- developer log page
+- issue trackers
+- initial project spec?
+
+- struggles?
+- links
+- objectives?
+- contributors? or a different page
+
+## Examples
+
+show example videos
+
+superimpose demo of using the site?
