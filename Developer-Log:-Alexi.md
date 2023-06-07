@@ -559,4 +559,5 @@ Overall:
 - documentation, working on final presentation: 1 hr
 - rewiring, trying to fix board: 1 hr
 - soldering and assembling board: 1 hr
-- working on tech showcase presentation: 1 hr
+- working on tech showcase presentation: 2 hrs
+    - metrics
