@@ -561,3 +561,6 @@ Overall:
 - soldering and assembling board: 1 hr
 - working on tech showcase presentation: 2 hrs
     - metrics
+
+Neo:
+- board clears on ctrl + c: 1 hr
