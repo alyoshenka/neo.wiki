@@ -564,3 +564,6 @@ Overall:
 
 Neo:
 - board clears on ctrl + c: 1 hr
+
+Overall: 
+- test presentation: 1 hr
