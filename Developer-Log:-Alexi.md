@@ -571,3 +571,6 @@ Overall:
 Dibiasky:
 - team meeting and small fixes: 1 hr
 - fixing routing issue in deployment: 1 hr
+
+Overall:
+- practice presentation: 1 hr
