@@ -567,3 +567,6 @@ Neo:
 
 Overall: 
 - test presentation: 1 hr
+
+Dibiasky:
+- team meeting and small fixes: 1 hr
