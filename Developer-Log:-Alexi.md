@@ -577,3 +577,4 @@ Overall:
 
 Dibiasky:
 - allowing multiple pages in deployment: 1 hr
+- working on About page content: 1 hr
