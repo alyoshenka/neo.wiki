@@ -574,3 +574,6 @@ Dibiasky:
 
 Overall:
 - practice presentation: 1 hr
+
+Dibiasky:
+- allowing multiple pages in deployment: 1 hr
