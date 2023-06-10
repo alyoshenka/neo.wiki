@@ -580,3 +580,6 @@ Dibiasky:
 - working on About page content: 1 hr
 
 ### logged 6/9: 25 hrs
+
+Dibiasky:
+- filling out the `About` page: 1 hr
