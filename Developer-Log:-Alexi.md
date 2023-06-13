@@ -583,3 +583,6 @@ Dibiasky:
 
 Dibiasky:
 - filling out the `About` page: 1 hr
+
+Overall:
+- small tweaks: 1 hr
