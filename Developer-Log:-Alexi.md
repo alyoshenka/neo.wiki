@@ -587,3 +587,4 @@ Dibiasky:
 Overall:
 - small tweaks: 1 hr
 - setting up board: 1 hr
+- team meeting, small tweaks: 1 hr
